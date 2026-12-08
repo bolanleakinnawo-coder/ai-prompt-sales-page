@@ -1,0 +1,19 @@
+AI Prompt Kit for Business Owners - sales page
+
+BEFORE YOU PUT IT ONLINE, open index.html in a text editor and:
+1. Prices: replace the ₦XX placeholders with your real prices (search for "₦XX").
+2. Checkout link: find  var CHECKOUT_URL = "";  near the bottom and paste your Selar link between the quotes.
+   Until you do, every "Get instant access" button scrolls to the price section.
+3. Contact: replace "[your WhatsApp / email]" in the footer.
+4. Testimonials: the section is hidden for now. When you have 2 real testimonials, replace the
+   placeholder text and remove the word "hidden" from the line that starts with  <section class="testi hidden"
+5. Countdown (optional): find  var OFFER_ENDS = "";  near the bottom and put the REAL date and time your
+   launch price ends, in Nigeria time, like this:  var OFFER_ENDS = "2026-12-20T23:59:00+01:00";
+   The countdown then shows in the price card and the mobile buy bar, and hides itself when the date passes.
+   When it ends, actually raise the price to the regular price, so the countdown stays honest.
+   Leave it empty and no countdown shows.
+
+PUT IT ONLINE (free, about 2 minutes) - Netlify Drop
+1. Go to https://app.netlify.com/drop on a computer.
+2. Unzip this file and drag the whole "AI Prompt Kit Sales Page" folder onto the page.
+3. You get a live link. Create a free account so it doesn't expire. You can connect your own domain later.
