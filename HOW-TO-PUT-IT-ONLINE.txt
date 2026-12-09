@@ -2,7 +2,7 @@ AI Prompt Kit for Business Owners - sales page
 
 BEFORE YOU PUT IT ONLINE, open index.html in a text editor and:
 1. Prices: replace the ₦XX placeholders with your real prices (search for "₦XX").
-2. Checkout link: find  var CHECKOUT_URL = "";  near the bottom and paste your Selar link between the quotes.
+2. Checkout link: already added (https://selar.com/89v98v9ht5). To change it, find  var CHECKOUT_URL  near the bottom.
    Until you do, every "Get instant access" button scrolls to the price section.
 3. Contact: replace "[your WhatsApp / email]" in the footer.
 4. Testimonials: the section is hidden for now. When you have 2 real testimonials, replace the
@@ -17,3 +17,9 @@ PUT IT ONLINE (free, about 2 minutes) - Netlify Drop
 1. Go to https://app.netlify.com/drop on a computer.
 2. Unzip this file and drag the whole "AI Prompt Kit Sales Page" folder onto the page.
 3. You get a live link. Create a free account so it doesn't expire. You can connect your own domain later.
+
+THANK-YOU PAGE (after payment)
+- The thank-you page is included: thank-you.html, with the PDF downloads in the downloads folder.
+- Once the sales page is online, it lives at:  YOUR-SALES-PAGE-LINK/thank-you
+  e.g. https://ai-prompt-kit.vercel.app/thank-you
+- Paste that link into Selar: Products > your product > Edit > Redirect URL (redirect after payment).
