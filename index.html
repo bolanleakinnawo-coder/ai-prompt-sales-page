@@ -1,697 +1,4280 @@
-<!DOCTYPE html><html lang="en" class="js"><head><meta charset="utf-8"><meta name="format-detection" content="telephone=no"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AI Prompt Kit for Business Owners</title>
-<meta name="description" content="Fix why you're not making sales. 39 ready-to-use AI prompts to fix where you're losing customers, create content, reply to enquiries and sell more. Works with ChatGPT, Claude and Gemini.">
-<meta property="og:title" content="AI Prompt Kit for Business Owners">
-<meta property="og:description" content="Fix why you're not making sales. Go from 'How much?' to 'I've sent the money' with 39 ready-to-use AI prompts to fix where you're losing customers, plus posts, videos, replies and sales messages.">
-<meta property="og:image" content="assets/app-home.jpg">
-<meta name="theme-color" content="#0F3D33">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@700;800&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#151515;--ink2:#3B3B38;--muted:#6E6B63;--y:#F5B800;--yd:#D99E00;--cream:#FBF8F1;--sy:#FFF2C6;--line:#E9E3D4;--char:#1B1B1A}
-*{box-sizing:border-box}html,body{margin:0}
-body{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased;font-feature-settings:"cv11","ss01"}
-h1,h2,h3{font-family:"Inter Display","Inter Tight",Inter,sans-serif;letter-spacing:-.025em;margin:0}
-.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--y);color:var(--ink);font-weight:700;font-size:16px;padding:17px 30px;border-radius:999px;text-decoration:none;box-shadow:0 6px 0 var(--yd);letter-spacing:.01em}
-.btn.dark{background:var(--ink);color:#fff;box-shadow:none}
-.btn .arr{font-size:18px}
-.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--yd)}
-section{padding:110px 0}
-/* nav */
-nav{position:sticky;top:0;background:rgba(251,248,241,.94);border-bottom:1px solid var(--line);z-index:5}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.01em}
-.logo .mk{width:30px;height:30px;border-radius:8px;background:var(--ink);display:grid;place-items:center}
-.logo .mk i{width:12px;height:12px;border-radius:3px;background:var(--y);display:block}
-.links{display:flex;gap:34px;font-size:15px;color:var(--ink2);font-weight:500}
-nav .btn{padding:12px 22px;font-size:14px;box-shadow:0 4px 0 var(--yd)}
-/* hero */
-.hero{padding:80px 0 110px;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 10px;font-size:13.5px;font-weight:600;color:var(--ink2)}
-.pill b{background:var(--y);border-radius:999px;padding:3px 10px;font-size:12px;color:var(--ink)}
-.hero h1{font-size:57px;line-height:1.04;font-weight:800;margin:26px 0 24px}
-.hero h1 .hl{background:linear-gradient(transparent 62%,var(--y) 62%,var(--y) 92%,transparent 92%)}
-.hero p.lead{font-size:16px;line-height:1.32;color:var(--ink2);margin:0 0 30px;max-width:540px}
-.works{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--muted);margin-bottom:34px}
-.works span.t{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 12px;color:var(--ink);font-weight:600}
-.buyrow{display:flex;align-items:center;gap:26px}
-.price{line-height:1.25}
-.price .r{font-size:14px;color:var(--muted)}
-.price .l{font-size:26px;font-weight:800;font-family:"Inter Display","Inter Tight"}
-.price .l small{font-size:13px;font-weight:600;color:var(--muted);font-family:Inter;margin-left:4px}
-.trust{margin-top:24px;font-size:13.5px;color:var(--muted);display:flex;gap:22px;white-space:nowrap}
-.trust span::before{content:"✓";color:var(--yd);font-weight:800;margin-right:6px}
-/* product mockup */
-.stage{position:relative;height:600px}
-.blob{position:absolute;inset:40px 10px 20px 40px;background:var(--sy);border-radius:40px;transform:rotate(-4deg)}
-.sheet{position:absolute;width:250px;height:340px;background:#fff;border-radius:14px;box-shadow:0 20px 40px rgba(40,30,0,.12);padding:22px;border:1px solid #EEE7D6}
-.sheet .tag{font-size:10px;font-weight:700;letter-spacing:.12em;color:var(--yd)}
-.sheet .big{font-family:"Inter Display","Inter Tight";font-weight:800;font-size:46px;line-height:1;margin:14px 0 8px}
-.sheet .nm{font-weight:700;font-size:15px;line-height:1.25}
-.sheet .ln{height:7px;background:#F1ECE0;border-radius:4px;margin-top:10px}
-.s1{left:10px;top:250px;transform:rotate(-8deg)}
-.s2{left:60px;top:220px;transform:rotate(-3deg)}
-.phone{position:absolute;right:40px;top:30px;width:270px;height:540px;background:var(--ink);border-radius:42px;padding:12px;box-shadow:0 30px 60px rgba(20,15,0,.28)}
-.screen{width:100%;height:100%;background:var(--char);border-radius:32px;overflow:hidden;position:relative}
-.cover{position:absolute;inset:0;padding:46px 24px 24px;color:#fff;display:flex;flex-direction:column}
-.cover .k{font-size:10px;letter-spacing:.18em;font-weight:700;color:var(--y)}
-.cover h3{font-size:34px;line-height:1.02;font-weight:800;margin:14px 0 14px;color:#fff}
-.cover h3 em{font-style:normal;color:var(--y)}
-.cover .sub{font-size:12px;line-height:1.5;color:#CFCBC1}
-.cover .grid{margin-top:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
-.cover .grid div{aspect-ratio:1;border-radius:8px;background:#2A2A28;display:grid;place-items:center;font-weight:800;font-size:15px;color:#fff;font-family:"Inter Display","Inter Tight"}
-.cover .grid div.on{background:var(--y);color:var(--ink)}
-.cover .meta{font-size:11px;color:#9C988E;margin-top:14px;display:flex;justify-content:space-between}
-.chat{position:absolute;background:#fff;border-radius:16px;box-shadow:0 18px 40px rgba(30,20,0,.16);padding:14px 16px;width:250px;border:1px solid #EFE8D6}
-.chat .who{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-.chat p{margin:0;font-size:13.5px;line-height:1.45}
-.c1{left:-10px;top:150px;width:190px;z-index:3}
-.c1 .q{display:inline-block;background:#F3EFE5;border-radius:12px;padding:6px 12px;font-weight:600}
-.c2{right:-30px;top:235px;width:265px;background:#fff;color:var(--ink);border:2px solid var(--y);z-index:3}
-.c2 .who{color:var(--yd)}
-/* strip */
-.strip{background:var(--ink);color:#fff;padding:34px 0}
-.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.strip .n{font-family:"Inter Display","Inter Tight";font-size:40px;font-weight:800;color:var(--y);line-height:1}
-.strip .d{font-size:14.5px;color:#D3CFC5;margin-top:6px}
-/* section heads */
-.head{max-width:720px;margin:0 auto 60px;text-align:center}
-.head h2{font-size:48px;line-height:1.08;font-weight:800;margin:14px 0 18px}
-.head p{font-size:18.5px;line-height:1.6;color:var(--ink2);margin:0}
-/* problem */
-.probs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.prob{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 28px 30px}
-.prob .ic{width:42px;height:42px;border-radius:12px;background:var(--sy);display:grid;place-items:center;font-size:20px;margin-bottom:18px}
-.prob h3{font-size:20px;line-height:1.3;margin-bottom:8px;font-weight:700}
-.prob p{margin:0;font-size:15.5px;line-height:1.55;color:var(--muted)}
-.prob.wide{grid-column:span 3;background:var(--sy);border-color:#F2DE95;display:flex;align-items:center;justify-content:space-between;gap:30px}
-.prob.wide h3{font-size:24px;margin:0}
-.prob.wide p{font-size:16.5px;color:var(--ink2)}
-/* solution */
-.sol{background:var(--char);color:#fff;border-radius:48px;margin:0 24px}
-.sol .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.sol h2{font-size:50px;line-height:1.06;font-weight:800;margin:16px 0 22px;color:#fff}
-.sol h2 em{font-style:normal;color:var(--y)}
-.sol p{font-size:18px;line-height:1.65;color:#D6D2C8;margin:0 0 30px}
-.feats{display:grid;gap:16px}
-.feat{background:#262624;border:1px solid #33332F;border-radius:20px;padding:24px 26px;display:flex;gap:18px}
-.feat .num{flex:none;width:38px;height:38px;border-radius:50%;background:var(--y);color:var(--ink);font-weight:800;display:grid;place-items:center}
-.feat h3{font-size:19px;margin-bottom:6px;color:#fff}
-.feat p{font-size:15px;line-height:1.55;color:#B9B5AB;margin:0}
-/* inside */
-.secs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.sec{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 24px 28px;display:flex;flex-direction:column}
-.sec .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
-.sec .L{width:46px;height:46px;border-radius:13px;background:var(--ink);color:var(--y);font-family:"Inter Display","Inter Tight";font-weight:800;font-size:22px;display:grid;place-items:center}
-.sec .cnt{font-size:12.5px;font-weight:700;background:var(--sy);border-radius:999px;padding:5px 11px}
-.sec h3{font-size:19px;line-height:1.25;margin-bottom:10px}
-.sec p{margin:0;font-size:14.5px;line-height:1.55;color:var(--muted)}
-.extras{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
-.ext{background:var(--sy);border:1px solid #F2DE95;border-radius:20px;padding:26px 28px;display:flex;gap:20px;align-items:center}
-.ext .L{width:52px;height:52px;border-radius:14px;background:var(--y);display:grid;place-items:center;font-size:24px;flex:none}
-.ext h3{font-size:20px;margin-bottom:6px}
-.ext p{margin:0;font-size:15px;line-height:1.5;color:var(--ink2)}
-.ext .bonus{font-size:11px;font-weight:800;letter-spacing:.12em;background:var(--ink);color:var(--y);border-radius:6px;padding:3px 8px;margin-left:8px;vertical-align:3px}
-/* outcomes */
-.out{background:var(--sy)}
-.out .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
-.out h2{font-size:46px;line-height:1.08;font-weight:800;margin:14px 0 18px}
-.out .intro p{font-size:18px;line-height:1.6;color:var(--ink2);margin:0 0 30px}
-.checks{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.chk{background:#fff;border-radius:16px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start;font-size:16px;font-weight:600;line-height:1.4;border:1px solid #F0E3B5}
-.chk i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--y);font-style:normal;font-size:13px;display:grid;place-items:center;margin-top:-1px}
-/* who */
-.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;max-width:960px;margin:0 auto}
-.tg{background:#fff;border:1px solid var(--line);border-radius:999px;padding:15px 24px;font-size:17px;font-weight:600;display:flex;align-items:center;gap:10px}
-.tg span{font-size:20px}
-.tg.hl{background:var(--ink);color:#fff;border-color:var(--ink)}
-.whonote{text-align:center;margin-top:34px;font-size:16.5px;color:var(--ink2)}
-/* how */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;position:relative}
-.steps::before{content:"";position:absolute;top:31px;left:10%;right:10%;height:2px;background:repeating-linear-gradient(90deg,var(--yd) 0 8px,transparent 8px 16px)}
-.st{text-align:center;position:relative}
-.st .c{width:62px;height:62px;border-radius:50%;background:var(--y);display:grid;place-items:center;margin:0 auto 22px;font-family:"Inter Display","Inter Tight";font-weight:800;font-size:24px;border:6px solid var(--cream)}
-.st h3{font-size:18px;margin-bottom:8px}
-.st p{font-size:14.5px;line-height:1.5;color:var(--muted);margin:0 auto;max-width:190px}
-/* testimonials */
-.testi{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.tcards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.tc{border:2px dashed #E3D7B5;border-radius:24px;padding:36px;background:var(--cream)}
-.tc .q{font-family:"Inter Display","Inter Tight";font-size:60px;line-height:.6;color:var(--y);font-weight:800}
-.tc .txt{font-size:18px;line-height:1.6;color:var(--muted);margin:14px 0 26px;font-style:italic}
-.tc .p{display:flex;align-items:center;gap:14px}
-.tc .av{width:48px;height:48px;border-radius:50%;background:#EDE5D0;display:grid;place-items:center;font-size:11px;color:var(--muted);font-weight:600}
-.tc .nm{font-weight:700;color:var(--ink2)}
-.tc .bz{font-size:14px;color:var(--muted)}
-/* pricing */
-.pricing .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.pricing h2{font-size:48px;line-height:1.06;font-weight:800;margin:14px 0 20px}
-.pricing .copy p{font-size:18px;line-height:1.65;color:var(--ink2);margin:0 0 18px}
-.pcard{background:var(--ink);color:#fff;border-radius:32px;padding:44px;position:relative;box-shadow:0 30px 60px rgba(20,15,0,.18)}
-.pcard .badge{position:absolute;top:-16px;left:44px;background:var(--y);color:var(--ink);font-weight:800;font-size:13px;letter-spacing:.08em;padding:8px 16px;border-radius:999px}
-.pcard .nm{font-size:15px;color:#BDB9AE;font-weight:600;margin-top:6px}
-.pcard .reg{font-size:16px;color:#9D998F;margin-top:22px}
-.pcard .launch{font-family:"Inter Display","Inter Tight";font-size:64px;font-weight:800;color:var(--y);line-height:1;margin:6px 0 4px}
-.pcard .once{font-size:14px;color:#BDB9AE}
-.pcard ul{list-style:none;padding:0;margin:28px 0 32px;display:grid;gap:12px;border-top:1px solid #34342F;padding-top:26px}
-.pcard li{font-size:15.5px;display:flex;gap:12px;color:#E7E3DA}
-.pcard li::before{content:"✓";color:var(--y);font-weight:800}
-.pcard .btn{width:100%;justify-content:center;font-size:17px;padding:20px}
-.pcard .fine{text-align:center;font-size:13px;color:#9D998F;margin-top:16px}
-/* faq */
-.faqs{max-width:900px;margin:0 auto;display:grid;gap:14px}
-.fq{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 28px}
-.fq h3{font-size:18px;display:flex;justify-content:space-between;align-items:center;font-weight:700}
-.fq h3::after{content:"–";font-size:24px;color:var(--yd);font-weight:700}
-.fq.closed h3::after{content:"+"}
-.fq p{margin:10px 0 0;font-size:16px;line-height:1.6;color:var(--ink2);max-width:760px}
-/* final */
-.final{padding:0 24px 110px}
-.fbox{background:var(--y);border-radius:48px;padding:90px 40px;text-align:center;position:relative;overflow:hidden}
-.fbox::before,.fbox::after{content:"";position:absolute;border-radius:50%;border:2px solid rgba(21,21,21,.08)}
-.fbox::before{width:520px;height:520px;left:-200px;top:-260px}
-.fbox::after{width:420px;height:420px;right:-160px;bottom:-240px}
-.fbox h2{font-size:56px;line-height:1.05;font-weight:800;max-width:820px;margin:0 auto 20px}
-.fbox p{font-size:19px;line-height:1.6;max-width:640px;margin:0 auto 36px;color:#2D2A20}
-.fbox .note{font-size:14px;margin-top:20px;color:#3D3826}
-/* footer */
-footer{background:var(--ink);color:#BDB9AE;padding:56px 0 40px}
-footer .wrap{display:flex;justify-content:space-between;align-items:flex-start;gap:40px}
-footer .logo{color:#fff}
-footer .logo .mk{background:var(--y)} footer .logo .mk i{background:var(--ink)}
-footer .cols{display:flex;gap:60px;font-size:14.5px}
-footer .cols div{display:grid;gap:10px}
-footer .cols b{color:#fff;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
-footer .bottom{border-top:1px solid #2E2E2B;margin-top:44px;padding-top:24px;font-size:13px;display:flex;justify-content:space-between}
-/* mobile */
-@media (max-width:640px){
- .wrap{padding:0 22px} section{padding:72px 0}
- .links,nav .btn{display:none}
- .hero{padding:40px 0 70px}.hero .wrap{grid-template-columns:1fr;gap:20px}
- .hero h1{font-size:41px;margin:20px 0 18px} .hero p.lead{font-size:14px;line-height:1.32}
- .works{flex-wrap:wrap}
- .buyrow{flex-direction:column;align-items:stretch;gap:16px}.buyrow .btn{justify-content:center}
- .trust{flex-wrap:wrap;gap:8px 16px}
- .stage{height:480px;transform:scale(.86);transform-origin:top center;margin-bottom:-60px}
- .s1,.s2{left:0} .phone{right:10px} .c1{left:-6px;top:330px} .c2{right:-6px;top:440px;width:230px} .trust{white-space:normal}
- .strip .wrap{grid-template-columns:1fr 1fr;gap:26px}
- .head h2,.sol h2,.out h2,.pricing h2{font-size:34px}.head p{font-size:17px}
- .probs,.secs,.extras,.checks,.tcards{grid-template-columns:1fr}
- .prob.wide{grid-column:auto;flex-direction:column;align-items:flex-start}
- .sol{margin:0 12px;border-radius:32px}.sol .wrap,.out .wrap,.pricing .wrap{grid-template-columns:1fr;gap:40px}
- .steps{grid-template-columns:1fr;gap:26px}.steps::before{display:none}
- .st{display:flex;text-align:left;gap:18px;align-items:flex-start}.st .c{margin:0;flex:none;width:52px;height:52px;font-size:20px;border:0}
- .st p{margin:0;max-width:none}
- .pcard{padding:34px 26px}.pcard .launch{font-size:52px}
- .final{padding:0 12px 72px}.fbox{padding:60px 24px;border-radius:32px}.fbox h2{font-size:36px}
- footer .wrap{flex-direction:column}.footer .cols{gap:30px}
- .tg{font-size:15px;padding:12px 18px}
-}
+<!doctype html>
+<html lang="en" class="js">
 
-/* forest green theme */
-:root{--ink:#17201D;--ink2:#3A4641;--muted:#6B746F;--y:#E3A93B;--yd:#B9862A;--cream:#F8F6F0;--sy:#F6EBD3;--line:#E4E0D4;--char:#0F3D33;--g:#0F3D33}
-.logo .mk,.strip,.btn.dark,.sec .L,.ext .bonus,.pcard,.chk i,.tg.hl,.st .c{background:var(--g)}
-.strip .n,.sec .L,.chk i,.ext .bonus{color:var(--y)}
-.st .c{color:#fff}
-.sol{background:var(--g)}.feat{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)}
-.feat p,.sol p{color:#C9D6D0}.feat .num{color:var(--ink)}
-.pcard ul{border-color:rgba(255,255,255,.14)}.pcard li,.pcard .nm,.pcard .once,.pcard .reg,.pcard .fine{color:#D3DFD9}
-.fbox{background:var(--g)}.fbox h2{color:#fff}.fbox p,.fbox .note{color:#C9D6D0}.fbox::before,.fbox::after{border-color:rgba(255,255,255,.08)}
-.fbox .btn.dark{background:var(--y);color:var(--ink);box-shadow:0 6px 0 var(--yd)}
-footer{background:#0B2E26}footer .logo .mk{background:var(--y)}footer .logo .mk i{background:var(--g)}footer .bottom{border-color:rgba(255,255,255,.1)}
-.screen{background:var(--g)}.cover .grid div{background:rgba(255,255,255,.08)}
-.c2{border-color:var(--y)}
-.st .c{border-color:var(--cream)}
-.tc{border-color:#E3D4AE}
+<head>
+  <!-- TikTok Pixel Code Start -->
+  <script>
+    !(function (w, d, t) {
+      w.TiktokAnalyticsObject = t;
+      var ttq = (w[t] = w[t] || []);
+      ((ttq.methods = [
+        "page",
+        "track",
+        "identify",
+        "instances",
+        "debug",
+        "on",
+        "off",
+        "once",
+        "ready",
+        "alias",
+        "group",
+        "enableCookie",
+        "disableCookie",
+        "holdConsent",
+        "revokeConsent",
+        "grantConsent",
+      ]),
+        (ttq.setAndDefer = function (t, e) {
+          t[e] = function () {
+            t.push([e].concat(Array.prototype.slice.call(arguments, 0)));
+          };
+        }));
+      for (var i = 0; i < ttq.methods.length; i++)
+        ttq.setAndDefer(ttq, ttq.methods[i]);
+      ((ttq.instance = function (t) {
+        for (var e = ttq._i[t] || [], n = 0; n < ttq.methods.length; n++)
+          ttq.setAndDefer(e, ttq.methods[n]);
+        return e;
+      }),
+        (ttq.load = function (e, n) {
+          var r = "https://analytics.tiktok.com/i18n/pixel/events.js",
+            o = n && n.partner;
+          ((ttq._i = ttq._i || {}),
+            (ttq._i[e] = []),
+            (ttq._i[e]._u = r),
+            (ttq._t = ttq._t || {}),
+            (ttq._t[e] = +new Date()),
+            (ttq._o = ttq._o || {}),
+            (ttq._o[e] = n || {}));
+          n = document.createElement("script");
+          ((n.type = "text/javascript"),
+            (n.async = !0),
+            (n.src = r + "?sdkid=" + e + "&lib=" + t));
+          e = document.getElementsByTagName("script")[0];
+          e.parentNode.insertBefore(n, e);
+        }));
 
-/* mobile hero arrangement */
-@media (max-width:640px){
- .hero{padding:28px 0 56px}
- .hero .wrap>div:first-child{display:flex;flex-direction:column}
- .pill{align-self:flex-start}
- .hero h1{font-size:38px;line-height:1.07;margin:18px 0 16px;text-wrap:balance}
- .hero p.lead{font-size:13.5px;line-height:1.32;margin-bottom:22px}
- .works{margin-bottom:22px}
- .buyrow{flex-direction:column;align-items:stretch;gap:12px}
- .buyrow .btn{justify-content:center;width:100%;padding:18px}
- .price{display:flex;justify-content:center;align-items:baseline;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
- .price .l{font-size:22px;order:-1}.price .l small{font-size:12.5px}
- .price .r{font-size:13px}
- .trust{justify-content:center;gap:6px 16px;margin-top:16px;white-space:normal}
- .stage{height:auto;transform:none;margin:34px 0 0;display:flex;flex-direction:column;align-items:center}
- .stage .blob{inset:10px 0 150px;transform:rotate(-3deg)}
- .sheet{display:none}
- .phone{position:relative;right:auto;top:auto;width:220px;height:440px;border-radius:36px;padding:10px}
- .screen{border-radius:28px}
- .cover{padding:36px 18px 18px}.cover h3{font-size:28px}
- .chat{position:relative!important;left:auto!important;right:auto!important;top:auto!important;width:auto!important;max-width:290px}
- .c1{align-self:flex-start;margin:16px 0 0 6px}
- .c2{align-self:flex-end;margin:12px 6px 0 0}
-}
+      ttq.load("DCE2U93C77UE19KM1AA0");
+      ttq.page();
+    })(window, document, "ttq");
+  </script>
+  <!-- TikTok Pixel Code End -->
+  <meta charset="utf-8" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>AI Prompt Kit for Business Owners</title>
+  <meta name="description"
+    content="Fix why you're not making sales. 39 ready-to-use AI prompts to fix where you're losing customers, create content, reply to enquiries and sell more. Works with ChatGPT, Claude and Gemini." />
+  <meta property="og:title" content="AI Prompt Kit for Business Owners" />
+  <meta property="og:description"
+    content="Fix why you're not making sales. Go from 'How much?' to 'I've sent the money' with 39 ready-to-use AI prompts to fix where you're losing customers, plus posts, videos, replies and sales messages." />
+  <meta property="og:image" content="assets/app-home.jpg" />
+  <meta name="theme-color" content="#0F3D33" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@700;800&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #151515;
+      --ink2: #3b3b38;
+      --muted: #6e6b63;
+      --y: #f5b800;
+      --yd: #d99e00;
+      --cream: #fbf8f1;
+      --sy: #fff2c6;
+      --line: #e9e3d4;
+      --char: #1b1b1a;
+    }
 
-.appshot{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-.screen{background:#F8F6F0!important}
-@media (max-width:640px){
- .hero .wrap>div:first-child{align-items:center;text-align:center}
- .pill{align-self:center}
- .hero p.lead{margin-left:auto;margin-right:auto}
- .works{justify-content:center}
- .stage .chat{display:none}
- .stage .blob{inset:30px 20px 10px}
- .phone{width:250px;height:520px;border-radius:40px;padding:10px}
- .screen{border-radius:31px}
-}
+    * {
+      box-sizing: border-box;
+    }
 
-.c2{top:505px!important}
-@media (max-width:640px){.trust{flex-direction:column;align-items:center;gap:6px}}
+    html,
+    body {
+      margin: 0;
+    }
 
-@media (max-width:640px){
- .stage .blob{display:none}
- .stage{margin-top:30px}
- .phone{width:100%;max-width:320px;height:420px;background:none;padding:0;border-radius:22px;box-shadow:0 24px 50px rgba(15,61,51,.16);border:1px solid var(--line);overflow:hidden;position:relative}
- .phone::after{content:"";position:absolute;left:0;right:0;bottom:0;height:110px;background:linear-gradient(rgba(248,246,240,0),var(--cream))}
- .screen{border-radius:0}
-}
-/* production additions */
-html{scroll-behavior:smooth}
-[id]{scroll-margin-top:90px}
-.links a:hover{color:var(--ink)}
-.btn{cursor:pointer;transition:transform .12s, box-shadow .12s}
-.btn:hover{transform:translateY(-1px)}
-.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--yd)}
-details.fq summary{list-style:none;cursor:pointer}
-details.fq summary::-webkit-details-marker{display:none}
-details.fq h3::after{content:"+"}
-details.fq[open] h3::after{content:"–"}
-details.fq p{margin-top:10px}
-.mbar{display:none}
-.hidden{display:none!important}
-@media (max-width:640px){
- nav .btn.navcta{display:inline-flex;padding:9px 14px;font-size:12.5px;box-shadow:0 3px 0 var(--yd)}
- .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(12px + env(safe-area-inset-bottom));align-items:center;gap:12px;box-shadow:0 -8px 24px rgba(0,0,0,.06);transform:translateY(110%);transition:transform .25s}
- .mbar.show{transform:none}
- .mbar .p{line-height:1.15}.mbar .p small{display:block;font-size:11px;color:var(--muted)}.mbar .p b{font-size:19px;font-family:"Inter Display","Inter Tight","Inter Tight",Inter,sans-serif}
- .mbar .btn{flex:1;justify-content:center;padding:14px;font-size:14px}
- footer{padding-bottom:110px}
-}
-nav{background:var(--cream)!important}
+    body {
+      font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      -webkit-font-smoothing: antialiased;
+      font-feature-settings: "cv11", "ss01";
+    }
 
-/* ===== v2: links, icons, bonuses, countdown, animation ===== */
-a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
-.links a{color:var(--ink2);transition:color .2s}
-.ico{width:22px;height:22px;display:block}
-.prob .ic{color:var(--g);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.prob:hover .ic{transform:translateY(-3px) rotate(-6deg)}
-.prob,.sec,.bn,.feat{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
-.prob:hover,.sec:hover,.bn:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(15,61,51,.10)}
-.chk i .ico{width:14px;height:14px;stroke-width:3}
-.tg span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sy);color:var(--g)}
-.tg span .ico{width:17px;height:17px}
-.tg.hl span{background:rgba(255,255,255,.12);color:var(--y)}
-.trust span::before,.pcard li::before{content:"";width:15px;height:15px;flex:none;display:inline-block;vertical-align:-2px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat}
-.trust span::before{color:var(--yd)} .pcard li::before{color:var(--y);margin-top:3px}
-/* bonuses */
-.bonuses{background:var(--g);color:#fff;border-radius:48px;margin:0 24px}
-.bonuses .head h2{color:#fff}.bonuses .head p{color:#C9D6D0}.bonuses .eyebrow{color:var(--y)}
-.bns{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
-.bn{grid-column:span 2;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:16px}
-.bn:nth-child(4),.bn:nth-child(5){grid-column:span 3}
-.bn .bi{width:50px;height:50px;border-radius:14px;background:var(--y);color:var(--g);display:grid;place-items:center}
-.bn .bi .ico{width:24px;height:24px}
-.bn .bt{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--y);margin-bottom:8px}
-.bn h3{font-size:19px;line-height:1.3;margin-bottom:8px;color:#fff}
-.bn p{margin:0;font-size:15px;line-height:1.55;color:#C9D6D0}
-.bn:hover{background:rgba(255,255,255,.09)}
-/* countdown */
-.cdown{margin:0 0 22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:16px 16px 14px;text-align:center}
-.cdl{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--y);margin-bottom:10px}
-.cdt{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.cdt div{background:rgba(0,0,0,.18);border-radius:12px;padding:10px 4px 8px}
-.cdt b{display:block;font-family:"Inter Display","Inter Tight",Inter,sans-serif;font-size:30px;font-weight:800;color:#fff;line-height:1;font-variant-numeric:tabular-nums}
-.cdt b.tick{animation:tick .45s ease}
-.cdt span{display:block;font-size:11px;color:#C9D6D0;margin-top:5px;letter-spacing:.04em}
-@keyframes tick{0%{transform:translateY(-35%);opacity:0}100%{transform:none;opacity:1}}
-/* button shine + pulse */
-.btn.shine{position:relative;overflow:hidden;isolation:isolate}
-.btn.shine::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.6s ease-in-out infinite 1.2s;z-index:-1}
-@keyframes shine{0%,55%{left:-60%}80%,100%{left:130%}}
-.btn .arr{display:inline-block;transition:transform .25s}
-.btn:hover .arr{transform:translateX(4px)}
-/* scroll reveal */
-.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
-.js .rv.in{opacity:1;transform:none}
-.js .prob.rv.in:hover,.js .sec.rv.in:hover,.js .bn.rv.in:hover{transform:translateY(-4px)}
-/* hero entrance */
-.js .hero .wrap>div:first-child>*{opacity:0;animation:up .8s cubic-bezier(.2,.8,.2,1) forwards}
-.js .hero .wrap>div:first-child>*:nth-child(1){animation-delay:.05s}
-.js .hero .wrap>div:first-child>*:nth-child(2){animation-delay:.15s}
-.js .hero .wrap>div:first-child>*:nth-child(3){animation-delay:.28s}
-.js .hero .wrap>div:first-child>*:nth-child(4){animation-delay:.38s}
-.js .hero .wrap>div:first-child>*:nth-child(5){animation-delay:.48s}
-.js .hero .wrap>div:first-child>*:nth-child(6){animation-delay:.58s}
-.js .stage{opacity:0;animation:up 1s cubic-bezier(.2,.8,.2,1) .35s forwards}
-.hero h1 .hl{background-size:0% 100%;background-repeat:no-repeat;animation:hl 1s cubic-bezier(.2,.8,.2,1) .9s forwards}
-@keyframes hl{to{background-size:100% 100%}}
-@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-/* floating hero pieces (desktop) */
-@media (min-width:641px){
- .c1{animation:float 6s ease-in-out infinite}
- .c2{animation:float 7s ease-in-out infinite 1s}
- .s1{animation:floatr1 8s ease-in-out infinite}
- .s2{animation:floatr2 9s ease-in-out infinite .5s}
- .phone{animation:float 8s ease-in-out infinite .3s}
-}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-@keyframes floatr1{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(-9deg) translateY(-8px)}}
-@keyframes floatr2{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(-2deg) translateY(-6px)}}
-.sec .L{transition:transform .35s}.sec:hover .L{transform:rotate(-8deg) scale(1.06)}
-.st .c{transition:transform .35s}.st:hover .c{transform:scale(1.08)}
-@media (max-width:640px){
- .bonuses{margin:0 12px;border-radius:32px}
- .bns{grid-template-columns:1fr}.bn,.bn:nth-child(4),.bn:nth-child(5){grid-column:auto;flex-direction:row;align-items:flex-start;padding:22px}
- .bn .bi{flex:none;width:44px;height:44px}
- .tags{display:grid;grid-template-columns:1fr 1fr;gap:10px}
- .tg{font-size:13.5px;padding:10px 12px;gap:8px;border-radius:14px;line-height:1.25}
- .tg span{width:26px;height:26px;flex:none}.tg span .ico{width:15px;height:15px}
- .tg.hl{grid-column:1/-1;justify-content:center}
- .cdt b{font-size:26px}
- .phone{animation:float 7s ease-in-out infinite 1.4s}
-}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv,.js .hero .wrap>div:first-child>*,.js .stage{opacity:1!important;transform:none!important}.hero h1 .hl{background-size:100% 100%}}
-@media (max-width:640px){.price{align-items:center}.price .l{white-space:nowrap;line-height:1.1}.price .l small{display:block;font-size:13px;margin-top:2px}}
+    h1,
+    h2,
+    h3 {
+      font-family: "Inter Display", "Inter Tight", Inter, sans-serif;
+      letter-spacing: -0.025em;
+      margin: 0;
+    }
 
-.leaksec{background:#fff}
-.lks{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;position:relative}
-.lk{background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:20px 16px;position:relative}
-.lk .lkn{width:32px;height:32px;border-radius:50%;background:#A23B3B;color:#fff;font-weight:800;display:grid;place-items:center;font-size:14px;margin-bottom:12px}
-.lk b{display:block;font-size:18px;margin-bottom:6px}
-.lk p{margin:0;font-size:14.5px;line-height:1.45;color:var(--ink2)}
-.lkfoot{margin-top:34px;display:flex;align-items:center;justify-content:space-between;gap:24px;background:#FBF0EE;border-radius:22px;padding:24px 28px}
-.lkfoot p{margin:0;font-size:17px;line-height:1.55;color:var(--ink2);max-width:640px}.lkfoot b{color:#8E2F2F}
-.sec.feat-i{grid-column:1/-1;background:#FBF0EE;border-color:#F0D6D2}
-.sec.feat-i .L{background:#A23B3B;color:#fff}
-.sec.feat-i h3{font-size:24px}.sec.feat-i p{font-size:16.5px;max-width:760px}
-.newtag{background:#A23B3B;color:#fff;border-radius:999px;padding:2px 8px;font-size:11px;letter-spacing:.06em;margin-right:6px}
-@media (max-width:980px){.lks{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:640px){.lks{grid-template-columns:1fr 1fr;gap:10px}.lk{padding:16px 14px}.lk b{font-size:16px}.lk p{font-size:13.5px}.lkfoot{flex-direction:column;align-items:stretch;text-align:center;padding:20px}.lkfoot .btn{justify-content:center}.sec.feat-i h3{font-size:20px}}
-.attn{border-left:4px solid var(--y);background:rgba(227,169,59,.10);border-radius:4px 14px 14px 4px;padding:14px 18px;font-size:16px;line-height:1.5;color:var(--ink2);margin:0 0 22px;max-width:560px;text-align:left}
-.attn b{color:#B9862A}
-.hero h1{font-size:50px}
-@media (max-width:640px){.attn{font-size:14.5px;padding:12px 14px;margin:0 auto 18px}.hero h1{font-size:34px}}
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
 
-/* ===== THEME: dark plum + orange/pink ===== */
-:root{--ink:#F6EEF9;--ink2:#D3C3DD;--muted:#A894B6;--y:#FF6B35;--yd:#C9431A;--cream:#1A0B26;--sy:rgba(255,107,53,.14);--line:rgba(255,255,255,.10);--char:#12071B;--g:#12071B;--card:#24112F;--card2:#2C1639;--grad:linear-gradient(95deg,#FF6B35 0%,#F0508F 55%,#D94BD8 100%)}
-body{background:#1A0B26!important;color:var(--ink)}
-nav{background:rgba(26,11,38,.92)!important;border-color:rgba(255,255,255,.08)!important}
-.links a{color:var(--ink2)!important}
-.btn{background:var(--grad)!important;color:#fff!important;box-shadow:0 10px 30px rgba(240,80,143,.35)!important}
-.btn.dark{background:#12071B!important}
-.eyebrow{color:#FF8A5B!important}
-.hero h1 .hl,.gt{background:var(--grad)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;animation:none!important;background-size:100% 100%!important}
-.pill,.works span.t,.prob,.sec,.chk,.tg,.fq,.price,.mbar,.testi,.lk,.ext,.tc{background:var(--card)!important;border-color:rgba(255,255,255,.09)!important;color:var(--ink)}
-.prob .ic,.sec .cnt,.tg span,.prob.wide{background:rgba(255,107,53,.16)!important;color:#FF8A5B!important}
-.prob.wide{background:linear-gradient(135deg,rgba(255,107,53,.18),rgba(217,75,216,.16))!important}
-.leaksec,.out,.pricing,.final{background:transparent!important}
-.sol,.bonuses,.strip{background:#12071B!important}
-.bonuses{border:1px solid rgba(255,255,255,.06)}
-.lkfoot,.sec.feat-i{background:linear-gradient(135deg,rgba(255,107,53,.16),rgba(217,75,216,.14))!important;border-color:rgba(255,138,91,.3)!important}
-.lkfoot p,.sec.feat-i p{color:var(--ink2)!important}.lkfoot b{color:#FF8A5B!important}
-.lk .lkn,.sec.feat-i .L,.lk .lkn{background:var(--grad)!important}
-.tg.hl{background:var(--grad)!important;border-color:transparent!important}
-.pcard{background:linear-gradient(160deg,#2C1639,#1A0B26)!important;border:1px solid rgba(255,138,91,.3)!important}
-.st .c{background:var(--grad)!important;color:#fff!important}
-.blob{background:radial-gradient(closest-side,rgba(240,80,143,.35),rgba(240,80,143,0))!important}
-.sheet,.chat,.c2,.phone{color:#1C1C1C}
-.sheet .nm,.sheet .big{color:#1C1C1C!important}
-.chat .q,.c1 .q{color:#1C1C1C}
-.phone::after{background:linear-gradient(rgba(26,11,38,0),#1A0B26)!important}
-.attn{background:rgba(255,107,53,.10)!important;border-left-color:#FF6B35!important;color:var(--ink2)!important}.attn b{color:#FF8A5B!important}
-.price .r,.price small{color:var(--muted)!important}
-.trust span::before{color:#FF8A5B!important}
-footer{background:#12071B!important;color:var(--muted)}
-.chk i{background:var(--grad)!important;color:#fff!important}
-.fq summary h3,.fq h3{color:var(--ink)!important}.fq p{color:var(--ink2)!important}
-.prob h3,.sec h3,.chk,.tg,.lk b{color:var(--ink)!important}.prob p,.sec p,.lk p{color:var(--ink2)!important}
-.mbar{border-top:1px solid rgba(255,255,255,.1)!important}
-.topbar{background:linear-gradient(95deg,#FF6B35,#F0508F);color:#fff;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;padding:9px 16px;font-size:14.5px;font-weight:600;text-align:center}
-.topbar s{opacity:.75;font-weight:500}.topbar a{color:#fff;text-decoration:underline;text-underline-offset:3px;font-weight:800}
-.tbcd b{background:rgba(0,0,0,.18);border-radius:6px;padding:2px 6px;font-variant-numeric:tabular-nums}
-.tagpill{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,138,91,.45);background:rgba(255,107,53,.08);border-radius:999px;padding:8px 16px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#FF9C6E;margin-bottom:18px}
-.tagpill i{width:7px;height:7px;border-radius:50%;background:#FF6B35;box-shadow:0 0 10px #FF6B35}
-.hero p.lead b{color:var(--ink)}
-@media (max-width:640px){.tagpill{font-size:10.5px;letter-spacing:.08em;padding:7px 12px}.topbar{font-size:13px;gap:10px}}
-.attn2{border:1px solid rgba(255,255,255,.10);border-left:4px solid #FF8A1F;background:rgba(255,255,255,.04);border-radius:2px 10px 10px 2px;padding:14px 18px;font-size:16px;line-height:1.55;color:var(--ink2);margin:0 0 24px;max-width:560px;text-align:left}
-.attn2 b{color:#FFA53A}
-@media (max-width:640px){.attn2{font-size:14.5px;padding:12px 14px;margin:0 0 20px}}
-.attn2{font-size:14px!important;padding:9px 14px!important;margin:0 0 18px!important;line-height:1.45!important}
-@media (max-width:640px){
- .attn2{font-size:12.5px!important;padding:8px 12px!important;margin:0 0 14px!important}
- .secs{gap:10px!important}
- .sec{padding:14px 16px!important;border-radius:14px!important}
- .sec .top{margin-bottom:8px!important}
- .sec .L{width:32px!important;height:32px!important;font-size:16px!important;border-radius:9px!important}
- .sec .cnt{font-size:11px!important;padding:3px 9px!important}
- .sec h3{font-size:16px!important;margin-bottom:4px!important}
- .sec p{font-size:13px!important;line-height:1.45!important}
- .sec.feat-i h3{font-size:18px!important}.sec.feat-i p{font-size:13.5px!important}
-}
-@media (max-width:640px){
- .sec{display:grid!important;grid-template-columns:32px 1fr;column-gap:12px;align-items:start;padding:12px 14px!important}
- .sec .top{display:contents!important}
- .sec .L{grid-column:1;grid-row:1/span 2}
- .sec h3{grid-column:2;grid-row:1;margin:4px 0 2px!important;font-size:15.5px!important}
- .sec p{grid-column:2;grid-row:2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px!important}
- .sec .cnt{display:none!important}
- .secs{gap:8px!important}
-}
-</style></head><body>
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--y);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 16px;
+      padding: 17px 30px;
+      border-radius: 999px;
+      text-decoration: none;
+      box-shadow: 0 6px 0 var(--yd);
+      letter-spacing: 0.01em;
+    }
 
+    .btn.dark {
+      background: var(--ink);
+      color: #fff;
+      box-shadow: none;
+    }
 
-<div class="topbar" id="topbar"><span id="tbtext">Launch price <b>₦5,000</b> <s>₦10,000</s></span><span class="tbcd" id="tbcd" hidden><b data-t="d">00</b>d <b data-t="h">00</b>h <b data-t="m">00</b>m <b data-t="s">00</b>s</span><a href="#s-price" data-checkout>Get Instant Access →</a></div>
-<nav><div class="wrap">
- <div class="logo"><span class="mk"><i></i></span>AI Prompt Kit</div>
- <div class="links"><a href="#s-problem">The problem</a><a href="#s-inside">What's inside</a><a href="#s-bonus">Bonuses</a><a href="#s-how">How it works</a><a href="#s-faq">FAQ</a></div>
- <a class="btn navcta" href="#s-price" data-checkout>Get instant access</a>
-</div></nav>
+    .btn .arr {
+      font-size: 18px;
+    }
 
-<header class="hero" id="s-hero"><div class="wrap">
- <div>
-  <div class="attn2"><b>Attention Business Owners:</b> If your sales go up and down, this was built for you.</div>
-  <h1>Why are your sales <span class="hl">up one week and gone the next?</span></h1>
-  <p class="lead">Every day your sales are slow, someone who wanted what you sell is <b>paying another business instead.</b> It’s rarely your product. It’s how you’re <b>communicating your value</b>. Fix that, and you move from <b>random sales to steady orders.</b></p>
-  <div class="works">Works with <span class="t">ChatGPT</span><span class="t">Claude</span><span class="t">Gemini</span></div>
-  <div class="buyrow">
-   <a class="btn shine" href="#s-price" data-checkout>FIX MY SALES NOW <span class="arr">→</span></a>
-   <div class="price"><div class="r">Regular price: <s>₦10,000</s></div><div class="l">₦5,000 <small>launch price</small></div></div>
+    .eyebrow {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--yd);
+    }
+
+    section {
+      padding: 110px 0;
+    }
+
+    /* nav */
+    nav {
+      position: sticky;
+      top: 0;
+      background: rgba(251, 248, 241, 0.94);
+      border-bottom: 1px solid var(--line);
+      z-index: 5;
+    }
+
+    nav .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+
+    .logo .mk {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--ink);
+      display: grid;
+      place-items: center;
+    }
+
+    .logo .mk i {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      background: var(--y);
+      display: block;
+    }
+
+    .links {
+      display: flex;
+      gap: 34px;
+      font-size: 15px;
+      color: var(--ink2);
+      font-weight: 500;
+    }
+
+    nav .btn {
+      padding: 12px 22px;
+      font-size: 14px;
+      box-shadow: 0 4px 0 var(--yd);
+    }
+
+    /* hero */
+    .hero {
+      padding: 80px 0 110px;
+      overflow: hidden;
+    }
+
+    .hero .wrap {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 16px 8px 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink2);
+    }
+
+    .pill b {
+      background: var(--y);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 12px;
+      color: var(--ink);
+    }
+
+    .hero h1 {
+      font-size: 57px;
+      line-height: 1.04;
+      font-weight: 800;
+      margin: 26px 0 24px;
+    }
+
+    .hero h1 .hl {
+      background: linear-gradient(transparent 62%,
+          var(--y) 62%,
+          var(--y) 92%,
+          transparent 92%);
+    }
+
+    .hero p.lead {
+      font-size: 16px;
+      line-height: 1.32;
+      color: var(--ink2);
+      margin: 0 0 30px;
+      max-width: 540px;
+    }
+
+    .works {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 34px;
+    }
+
+    .works span.t {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 6px 12px;
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .buyrow {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .price {
+      line-height: 1.25;
+    }
+
+    .price .r {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .price .l {
+      font-size: 26px;
+      font-weight: 800;
+      font-family: "Inter Display", "Inter Tight";
+    }
+
+    .price .l small {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      font-family: Inter;
+      margin-left: 4px;
+    }
+
+    .trust {
+      margin-top: 24px;
+      font-size: 13.5px;
+      color: var(--muted);
+      display: flex;
+      gap: 22px;
+      white-space: nowrap;
+    }
+
+    .trust span::before {
+      content: "✓";
+      color: var(--yd);
+      font-weight: 800;
+      margin-right: 6px;
+    }
+
+    /* product mockup */
+    .stage {
+      position: relative;
+      height: 600px;
+    }
+
+    .blob {
+      position: absolute;
+      inset: 40px 10px 20px 40px;
+      background: var(--sy);
+      border-radius: 40px;
+      transform: rotate(-4deg);
+    }
+
+    .sheet {
+      position: absolute;
+      width: 250px;
+      height: 340px;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 20px 40px rgba(40, 30, 0, 0.12);
+      padding: 22px;
+      border: 1px solid #eee7d6;
+    }
+
+    .sheet .tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--yd);
+    }
+
+    .sheet .big {
+      font-family: "Inter Display", "Inter Tight";
+      font-weight: 800;
+      font-size: 46px;
+      line-height: 1;
+      margin: 14px 0 8px;
+    }
+
+    .sheet .nm {
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.25;
+    }
+
+    .sheet .ln {
+      height: 7px;
+      background: #f1ece0;
+      border-radius: 4px;
+      margin-top: 10px;
+    }
+
+    .s1 {
+      left: 10px;
+      top: 250px;
+      transform: rotate(-8deg);
+    }
+
+    .s2 {
+      left: 60px;
+      top: 220px;
+      transform: rotate(-3deg);
+    }
+
+    .phone {
+      position: absolute;
+      right: 40px;
+      top: 30px;
+      width: 270px;
+      height: 540px;
+      background: var(--ink);
+      border-radius: 42px;
+      padding: 12px;
+      box-shadow: 0 30px 60px rgba(20, 15, 0, 0.28);
+    }
+
+    .screen {
+      width: 100%;
+      height: 100%;
+      background: var(--char);
+      border-radius: 32px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .cover {
+      position: absolute;
+      inset: 0;
+      padding: 46px 24px 24px;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cover .k {
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      font-weight: 700;
+      color: var(--y);
+    }
+
+    .cover h3 {
+      font-size: 34px;
+      line-height: 1.02;
+      font-weight: 800;
+      margin: 14px 0 14px;
+      color: #fff;
+    }
+
+    .cover h3 em {
+      font-style: normal;
+      color: var(--y);
+    }
+
+    .cover .sub {
+      font-size: 12px;
+      line-height: 1.5;
+      color: #cfcbc1;
+    }
+
+    .cover .grid {
+      margin-top: auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+    }
+
+    .cover .grid div {
+      aspect-ratio: 1;
+      border-radius: 8px;
+      background: #2a2a28;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 15px;
+      color: #fff;
+      font-family: "Inter Display", "Inter Tight";
+    }
+
+    .cover .grid div.on {
+      background: var(--y);
+      color: var(--ink);
+    }
+
+    .cover .meta {
+      font-size: 11px;
+      color: #9c988e;
+      margin-top: 14px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .chat {
+      position: absolute;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 18px 40px rgba(30, 20, 0, 0.16);
+      padding: 14px 16px;
+      width: 250px;
+      border: 1px solid #efe8d6;
+    }
+
+    .chat .who {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .chat p {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.45;
+    }
+
+    .c1 {
+      left: -10px;
+      top: 150px;
+      width: 190px;
+      z-index: 3;
+    }
+
+    .c1 .q {
+      display: inline-block;
+      background: #f3efe5;
+      border-radius: 12px;
+      padding: 6px 12px;
+      font-weight: 600;
+    }
+
+    .c2 {
+      right: -30px;
+      top: 235px;
+      width: 265px;
+      background: #fff;
+      color: var(--ink);
+      border: 2px solid var(--y);
+      z-index: 3;
+    }
+
+    .c2 .who {
+      color: var(--yd);
+    }
+
+    /* strip */
+    .strip {
+      background: var(--ink);
+      color: #fff;
+      padding: 34px 0;
+    }
+
+    .strip .wrap {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .strip .n {
+      font-family: "Inter Display", "Inter Tight";
+      font-size: 40px;
+      font-weight: 800;
+      color: var(--y);
+      line-height: 1;
+    }
+
+    .strip .d {
+      font-size: 14.5px;
+      color: #d3cfc5;
+      margin-top: 6px;
+    }
+
+    /* section heads */
+    .head {
+      max-width: 720px;
+      margin: 0 auto 60px;
+      text-align: center;
+    }
+
+    .head h2 {
+      font-size: 48px;
+      line-height: 1.08;
+      font-weight: 800;
+      margin: 14px 0 18px;
+    }
+
+    .head p {
+      font-size: 18.5px;
+      line-height: 1.6;
+      color: var(--ink2);
+      margin: 0;
+    }
+
+    /* problem */
+    .probs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .prob {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px 28px 30px;
+    }
+
+    .prob .ic {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--sy);
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      margin-bottom: 18px;
+    }
+
+    .prob h3 {
+      font-size: 20px;
+      line-height: 1.3;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .prob p {
+      margin: 0;
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+    .prob.wide {
+      grid-column: span 3;
+      background: var(--sy);
+      border-color: #f2de95;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .prob.wide h3 {
+      font-size: 24px;
+      margin: 0;
+    }
+
+    .prob.wide p {
+      font-size: 16.5px;
+      color: var(--ink2);
+    }
+
+    /* solution */
+    .sol {
+      background: var(--char);
+      color: #fff;
+      border-radius: 48px;
+      margin: 0 24px;
+    }
+
+    .sol .wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .sol h2 {
+      font-size: 50px;
+      line-height: 1.06;
+      font-weight: 800;
+      margin: 16px 0 22px;
+      color: #fff;
+    }
+
+    .sol h2 em {
+      font-style: normal;
+      color: var(--y);
+    }
+
+    .sol p {
+      font-size: 18px;
+      line-height: 1.65;
+      color: #d6d2c8;
+      margin: 0 0 30px;
+    }
+
+    .feats {
+      display: grid;
+      gap: 16px;
+    }
+
+    .feat {
+      background: #262624;
+      border: 1px solid #33332f;
+      border-radius: 20px;
+      padding: 24px 26px;
+      display: flex;
+      gap: 18px;
+    }
+
+    .feat .num {
+      flex: none;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--y);
+      color: var(--ink);
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+    }
+
+    .feat h3 {
+      font-size: 19px;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+
+    .feat p {
+      font-size: 15px;
+      line-height: 1.55;
+      color: #b9b5ab;
+      margin: 0;
+    }
+
+    /* inside */
+    .secs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .sec {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 26px 24px 28px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sec .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 22px;
+    }
+
+    .sec .L {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      background: var(--ink);
+      color: var(--y);
+      font-family: "Inter Display", "Inter Tight";
+      font-weight: 800;
+      font-size: 22px;
+      display: grid;
+      place-items: center;
+    }
+
+    .sec .cnt {
+      font-size: 12.5px;
+      font-weight: 700;
+      background: var(--sy);
+      border-radius: 999px;
+      padding: 5px 11px;
+    }
+
+    .sec h3 {
+      font-size: 19px;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .sec p {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+    .extras {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .ext {
+      background: var(--sy);
+      border: 1px solid #f2de95;
+      border-radius: 20px;
+      padding: 26px 28px;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .ext .L {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--y);
+      display: grid;
+      place-items: center;
+      font-size: 24px;
+      flex: none;
+    }
+
+    .ext h3 {
+      font-size: 20px;
+      margin-bottom: 6px;
+    }
+
+    .ext p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--ink2);
+    }
+
+    .ext .bonus {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      background: var(--ink);
+      color: var(--y);
+      border-radius: 6px;
+      padding: 3px 8px;
+      margin-left: 8px;
+      vertical-align: 3px;
+    }
+
+    /* outcomes */
+    .out {
+      background: var(--sy);
+    }
+
+    .out .wrap {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 70px;
+      align-items: start;
+    }
+
+    .out h2 {
+      font-size: 46px;
+      line-height: 1.08;
+      font-weight: 800;
+      margin: 14px 0 18px;
+    }
+
+    .out .intro p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: var(--ink2);
+      margin: 0 0 30px;
+    }
+
+    .checks {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .chk {
+      background: #fff;
+      border-radius: 16px;
+      padding: 18px 20px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.4;
+      border: 1px solid #f0e3b5;
+    }
+
+    .chk i {
+      flex: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: var(--y);
+      font-style: normal;
+      font-size: 13px;
+      display: grid;
+      place-items: center;
+      margin-top: -1px;
+    }
+
+    /* who */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .tg {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 15px 24px;
+      font-size: 17px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .tg span {
+      font-size: 20px;
+    }
+
+    .tg.hl {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    .whonote {
+      text-align: center;
+      margin-top: 34px;
+      font-size: 16.5px;
+      color: var(--ink2);
+    }
+
+    /* how */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      position: relative;
+    }
+
+    .steps::before {
+      content: "";
+      position: absolute;
+      top: 31px;
+      left: 10%;
+      right: 10%;
+      height: 2px;
+      background: repeating-linear-gradient(90deg,
+          var(--yd) 0 8px,
+          transparent 8px 16px);
+    }
+
+    .st {
+      text-align: center;
+      position: relative;
+    }
+
+    .st .c {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: var(--y);
+      display: grid;
+      place-items: center;
+      margin: 0 auto 22px;
+      font-family: "Inter Display", "Inter Tight";
+      font-weight: 800;
+      font-size: 24px;
+      border: 6px solid var(--cream);
+    }
+
+    .st h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .st p {
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: var(--muted);
+      margin: 0 auto;
+      max-width: 190px;
+    }
+
+    /* testimonials */
+    .testi {
+      background: #fff;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tcards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .tc {
+      border: 2px dashed #e3d7b5;
+      border-radius: 24px;
+      padding: 36px;
+      background: var(--cream);
+    }
+
+    .tc .q {
+      font-family: "Inter Display", "Inter Tight";
+      font-size: 60px;
+      line-height: 0.6;
+      color: var(--y);
+      font-weight: 800;
+    }
+
+    .tc .txt {
+      font-size: 18px;
+      line-height: 1.6;
+      color: var(--muted);
+      margin: 14px 0 26px;
+      font-style: italic;
+    }
+
+    .tc .p {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .tc .av {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #ede5d0;
+      display: grid;
+      place-items: center;
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .tc .nm {
+      font-weight: 700;
+      color: var(--ink2);
+    }
+
+    .tc .bz {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* pricing */
+    .pricing .wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .pricing h2 {
+      font-size: 48px;
+      line-height: 1.06;
+      font-weight: 800;
+      margin: 14px 0 20px;
+    }
+
+    .pricing .copy p {
+      font-size: 18px;
+      line-height: 1.65;
+      color: var(--ink2);
+      margin: 0 0 18px;
+    }
+
+    .pcard {
+      background: var(--ink);
+      color: #fff;
+      border-radius: 32px;
+      padding: 44px;
+      position: relative;
+      box-shadow: 0 30px 60px rgba(20, 15, 0, 0.18);
+    }
+
+    .pcard .badge {
+      position: absolute;
+      top: -16px;
+      left: 44px;
+      background: var(--y);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      padding: 8px 16px;
+      border-radius: 999px;
+    }
+
+    .pcard .nm {
+      font-size: 15px;
+      color: #bdb9ae;
+      font-weight: 600;
+      margin-top: 6px;
+    }
+
+    .pcard .reg {
+      font-size: 16px;
+      color: #9d998f;
+      margin-top: 22px;
+    }
+
+    .pcard .launch {
+      font-family: "Inter Display", "Inter Tight";
+      font-size: 64px;
+      font-weight: 800;
+      color: var(--y);
+      line-height: 1;
+      margin: 6px 0 4px;
+    }
+
+    .pcard .once {
+      font-size: 14px;
+      color: #bdb9ae;
+    }
+
+    .pcard ul {
+      list-style: none;
+      padding: 0;
+      margin: 28px 0 32px;
+      display: grid;
+      gap: 12px;
+      border-top: 1px solid #34342f;
+      padding-top: 26px;
+    }
+
+    .pcard li {
+      font-size: 15.5px;
+      display: flex;
+      gap: 12px;
+      color: #e7e3da;
+    }
+
+    .pcard li::before {
+      content: "✓";
+      color: var(--y);
+      font-weight: 800;
+    }
+
+    .pcard .btn {
+      width: 100%;
+      justify-content: center;
+      font-size: 17px;
+      padding: 20px;
+    }
+
+    .pcard .fine {
+      text-align: center;
+      font-size: 13px;
+      color: #9d998f;
+      margin-top: 16px;
+    }
+
+    /* faq */
+    .faqs {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      gap: 14px;
+    }
+
+    .fq {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 28px;
+    }
+
+    .fq h3 {
+      font-size: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+    }
+
+    .fq h3::after {
+      content: "–";
+      font-size: 24px;
+      color: var(--yd);
+      font-weight: 700;
+    }
+
+    .fq.closed h3::after {
+      content: "+";
+    }
+
+    .fq p {
+      margin: 10px 0 0;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ink2);
+      max-width: 760px;
+    }
+
+    /* final */
+    .final {
+      padding: 0 24px 110px;
+    }
+
+    .fbox {
+      background: var(--y);
+      border-radius: 48px;
+      padding: 90px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .fbox::before,
+    .fbox::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      border: 2px solid rgba(21, 21, 21, 0.08);
+    }
+
+    .fbox::before {
+      width: 520px;
+      height: 520px;
+      left: -200px;
+      top: -260px;
+    }
+
+    .fbox::after {
+      width: 420px;
+      height: 420px;
+      right: -160px;
+      bottom: -240px;
+    }
+
+    .fbox h2 {
+      font-size: 56px;
+      line-height: 1.05;
+      font-weight: 800;
+      max-width: 820px;
+      margin: 0 auto 20px;
+    }
+
+    .fbox p {
+      font-size: 19px;
+      line-height: 1.6;
+      max-width: 640px;
+      margin: 0 auto 36px;
+      color: #2d2a20;
+    }
+
+    .fbox .note {
+      font-size: 14px;
+      margin-top: 20px;
+      color: #3d3826;
+    }
+
+    /* footer */
+    footer {
+      background: var(--ink);
+      color: #bdb9ae;
+      padding: 56px 0 40px;
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 40px;
+    }
+
+    footer .logo {
+      color: #fff;
+    }
+
+    footer .logo .mk {
+      background: var(--y);
+    }
+
+    footer .logo .mk i {
+      background: var(--ink);
+    }
+
+    footer .cols {
+      display: flex;
+      gap: 60px;
+      font-size: 14.5px;
+    }
+
+    footer .cols div {
+      display: grid;
+      gap: 10px;
+    }
+
+    footer .cols b {
+      color: #fff;
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    footer .bottom {
+      border-top: 1px solid #2e2e2b;
+      margin-top: 44px;
+      padding-top: 24px;
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* mobile */
+    @media (max-width: 640px) {
+      .wrap {
+        padding: 0 22px;
+      }
+
+      section {
+        padding: 72px 0;
+      }
+
+      .links,
+      nav .btn {
+        display: none;
+      }
+
+      .hero {
+        padding: 40px 0 70px;
+      }
+
+      .hero .wrap {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .hero h1 {
+        font-size: 41px;
+        margin: 20px 0 18px;
+      }
+
+      .hero p.lead {
+        font-size: 14px;
+        line-height: 1.32;
+      }
+
+      .works {
+        flex-wrap: wrap;
+      }
+
+      .buyrow {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+      }
+
+      .buyrow .btn {
+        justify-content: center;
+      }
+
+      .trust {
+        flex-wrap: wrap;
+        gap: 8px 16px;
+      }
+
+      .stage {
+        height: 480px;
+        transform: scale(0.86);
+        transform-origin: top center;
+        margin-bottom: -60px;
+      }
+
+      .s1,
+      .s2 {
+        left: 0;
+      }
+
+      .phone {
+        right: 10px;
+      }
+
+      .c1 {
+        left: -6px;
+        top: 330px;
+      }
+
+      .c2 {
+        right: -6px;
+        top: 440px;
+        width: 230px;
+      }
+
+      .trust {
+        white-space: normal;
+      }
+
+      .strip .wrap {
+        grid-template-columns: 1fr 1fr;
+        gap: 26px;
+      }
+
+      .head h2,
+      .sol h2,
+      .out h2,
+      .pricing h2 {
+        font-size: 34px;
+      }
+
+      .head p {
+        font-size: 17px;
+      }
+
+      .probs,
+      .secs,
+      .extras,
+      .checks,
+      .tcards {
+        grid-template-columns: 1fr;
+      }
+
+      .prob.wide {
+        grid-column: auto;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .sol {
+        margin: 0 12px;
+        border-radius: 32px;
+      }
+
+      .sol .wrap,
+      .out .wrap,
+      .pricing .wrap {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .steps {
+        grid-template-columns: 1fr;
+        gap: 26px;
+      }
+
+      .steps::before {
+        display: none;
+      }
+
+      .st {
+        display: flex;
+        text-align: left;
+        gap: 18px;
+        align-items: flex-start;
+      }
+
+      .st .c {
+        margin: 0;
+        flex: none;
+        width: 52px;
+        height: 52px;
+        font-size: 20px;
+        border: 0;
+      }
+
+      .st p {
+        margin: 0;
+        max-width: none;
+      }
+
+      .pcard {
+        padding: 34px 26px;
+      }
+
+      .pcard .launch {
+        font-size: 52px;
+      }
+
+      .final {
+        padding: 0 12px 72px;
+      }
+
+      .fbox {
+        padding: 60px 24px;
+        border-radius: 32px;
+      }
+
+      .fbox h2 {
+        font-size: 36px;
+      }
+
+      footer .wrap {
+        flex-direction: column;
+      }
+
+      .footer .cols {
+        gap: 30px;
+      }
+
+      .tg {
+        font-size: 15px;
+        padding: 12px 18px;
+      }
+    }
+
+    /* forest green theme */
+    :root {
+      --ink: #17201d;
+      --ink2: #3a4641;
+      --muted: #6b746f;
+      --y: #e3a93b;
+      --yd: #b9862a;
+      --cream: #f8f6f0;
+      --sy: #f6ebd3;
+      --line: #e4e0d4;
+      --char: #0f3d33;
+      --g: #0f3d33;
+    }
+
+    .logo .mk,
+    .strip,
+    .btn.dark,
+    .sec .L,
+    .ext .bonus,
+    .pcard,
+    .chk i,
+    .tg.hl,
+    .st .c {
+      background: var(--g);
+    }
+
+    .strip .n,
+    .sec .L,
+    .chk i,
+    .ext .bonus {
+      color: var(--y);
+    }
+
+    .st .c {
+      color: #fff;
+    }
+
+    .sol {
+      background: var(--g);
+    }
+
+    .feat {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(255, 255, 255, 0.12);
+    }
+
+    .feat p,
+    .sol p {
+      color: #c9d6d0;
+    }
+
+    .feat .num {
+      color: var(--ink);
+    }
+
+    .pcard ul {
+      border-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .pcard li,
+    .pcard .nm,
+    .pcard .once,
+    .pcard .reg,
+    .pcard .fine {
+      color: #d3dfd9;
+    }
+
+    .fbox {
+      background: var(--g);
+    }
+
+    .fbox h2 {
+      color: #fff;
+    }
+
+    .fbox p,
+    .fbox .note {
+      color: #c9d6d0;
+    }
+
+    .fbox::before,
+    .fbox::after {
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+
+    .fbox .btn.dark {
+      background: var(--y);
+      color: var(--ink);
+      box-shadow: 0 6px 0 var(--yd);
+    }
+
+    footer {
+      background: #0b2e26;
+    }
+
+    footer .logo .mk {
+      background: var(--y);
+    }
+
+    footer .logo .mk i {
+      background: var(--g);
+    }
+
+    footer .bottom {
+      border-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .screen {
+      background: var(--g);
+    }
+
+    .cover .grid div {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .c2 {
+      border-color: var(--y);
+    }
+
+    .st .c {
+      border-color: var(--cream);
+    }
+
+    .tc {
+      border-color: #e3d4ae;
+    }
+
+    /* mobile hero arrangement */
+    @media (max-width: 640px) {
+      .hero {
+        padding: 28px 0 56px;
+      }
+
+      .hero .wrap>div:first-child {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .pill {
+        align-self: flex-start;
+      }
+
+      .hero h1 {
+        font-size: 38px;
+        line-height: 1.07;
+        margin: 18px 0 16px;
+        text-wrap: balance;
+      }
+
+      .hero p.lead {
+        font-size: 13.5px;
+        line-height: 1.32;
+        margin-bottom: 22px;
+      }
+
+      .works {
+        margin-bottom: 22px;
+      }
+
+      .buyrow {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+      }
+
+      .buyrow .btn {
+        justify-content: center;
+        width: 100%;
+        padding: 18px;
+      }
+
+      .price {
+        display: flex;
+        justify-content: center;
+        align-items: baseline;
+        gap: 10px;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 12px 16px;
+      }
+
+      .price .l {
+        font-size: 22px;
+        order: -1;
+      }
+
+      .price .l small {
+        font-size: 12.5px;
+      }
+
+      .price .r {
+        font-size: 13px;
+      }
+
+      .trust {
+        justify-content: center;
+        gap: 6px 16px;
+        margin-top: 16px;
+        white-space: normal;
+      }
+
+      .stage {
+        height: auto;
+        transform: none;
+        margin: 34px 0 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .stage .blob {
+        inset: 10px 0 150px;
+        transform: rotate(-3deg);
+      }
+
+      .sheet {
+        display: none;
+      }
+
+      .phone {
+        position: relative;
+        right: auto;
+        top: auto;
+        width: 220px;
+        height: 440px;
+        border-radius: 36px;
+        padding: 10px;
+      }
+
+      .screen {
+        border-radius: 28px;
+      }
+
+      .cover {
+        padding: 36px 18px 18px;
+      }
+
+      .cover h3 {
+        font-size: 28px;
+      }
+
+      .chat {
+        position: relative !important;
+        left: auto !important;
+        right: auto !important;
+        top: auto !important;
+        width: auto !important;
+        max-width: 290px;
+      }
+
+      .c1 {
+        align-self: flex-start;
+        margin: 16px 0 0 6px;
+      }
+
+      .c2 {
+        align-self: flex-end;
+        margin: 12px 6px 0 0;
+      }
+    }
+
+    .appshot {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+    }
+
+    .screen {
+      background: #f8f6f0 !important;
+    }
+
+    @media (max-width: 640px) {
+      .hero .wrap>div:first-child {
+        align-items: center;
+        text-align: center;
+      }
+
+      .pill {
+        align-self: center;
+      }
+
+      .hero p.lead {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .works {
+        justify-content: center;
+      }
+
+      .stage .chat {
+        display: none;
+      }
+
+      .stage .blob {
+        inset: 30px 20px 10px;
+      }
+
+      .phone {
+        width: 250px;
+        height: 520px;
+        border-radius: 40px;
+        padding: 10px;
+      }
+
+      .screen {
+        border-radius: 31px;
+      }
+    }
+
+    .c2 {
+      top: 505px !important;
+    }
+
+    @media (max-width: 640px) {
+      .trust {
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .stage .blob {
+        display: none;
+      }
+
+      .stage {
+        margin-top: 30px;
+      }
+
+      .phone {
+        width: 100%;
+        max-width: 320px;
+        height: 420px;
+        background: none;
+        padding: 0;
+        border-radius: 22px;
+        box-shadow: 0 24px 50px rgba(15, 61, 51, 0.16);
+        border: 1px solid var(--line);
+        overflow: hidden;
+        position: relative;
+      }
+
+      .phone::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 110px;
+        background: linear-gradient(rgba(248, 246, 240, 0), var(--cream));
+      }
+
+      .screen {
+        border-radius: 0;
+      }
+    }
+
+    /* production additions */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    [id] {
+      scroll-margin-top: 90px;
+    }
+
+    .links a:hover {
+      color: var(--ink);
+    }
+
+    .btn {
+      cursor: pointer;
+      transition:
+        transform 0.12s,
+        box-shadow 0.12s;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn:active {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 var(--yd);
+    }
+
+    details.fq summary {
+      list-style: none;
+      cursor: pointer;
+    }
+
+    details.fq summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.fq h3::after {
+      content: "+";
+    }
+
+    details.fq[open] h3::after {
+      content: "–";
+    }
+
+    details.fq p {
+      margin-top: 10px;
+    }
+
+    .mbar {
+      display: none;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 640px) {
+      nav .btn.navcta {
+        display: inline-flex;
+        padding: 9px 14px;
+        font-size: 12.5px;
+        box-shadow: 0 3px 0 var(--yd);
+      }
+
+      .mbar {
+        display: flex;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 20;
+        background: #fff;
+        border-top: 1px solid var(--line);
+        padding: 10px 16px calc(12px + env(safe-area-inset-bottom));
+        align-items: center;
+        gap: 12px;
+        box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.06);
+        transform: translateY(110%);
+        transition: transform 0.25s;
+      }
+
+      .mbar.show {
+        transform: none;
+      }
+
+      .mbar .p {
+        line-height: 1.15;
+      }
+
+      .mbar .p small {
+        display: block;
+        font-size: 11px;
+        color: var(--muted);
+      }
+
+      .mbar .p b {
+        font-size: 19px;
+        font-family:
+          "Inter Display", "Inter Tight", "Inter Tight", Inter, sans-serif;
+      }
+
+      .mbar .btn {
+        flex: 1;
+        justify-content: center;
+        padding: 14px;
+        font-size: 14px;
+      }
+
+      footer {
+        padding-bottom: 110px;
+      }
+    }
+
+    nav {
+      background: var(--cream) !important;
+    }
+
+    /* ===== v2: links, icons, bonuses, countdown, animation ===== */
+    a {
+      color: inherit;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .links a {
+      color: var(--ink2);
+      transition: color 0.2s;
+    }
+
+    .ico {
+      width: 22px;
+      height: 22px;
+      display: block;
+    }
+
+    .prob .ic {
+      color: var(--g);
+      transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .prob:hover .ic {
+      transform: translateY(-3px) rotate(-6deg);
+    }
+
+    .prob,
+    .sec,
+    .bn,
+    .feat {
+      transition:
+        transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+        box-shadow 0.35s;
+    }
+
+    .prob:hover,
+    .sec:hover,
+    .bn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px rgba(15, 61, 51, 0.1);
+    }
+
+    .chk i .ico {
+      width: 14px;
+      height: 14px;
+      stroke-width: 3;
+    }
+
+    .tg span {
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--sy);
+      color: var(--g);
+    }
+
+    .tg span .ico {
+      width: 17px;
+      height: 17px;
+    }
+
+    .tg.hl span {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--y);
+    }
+
+    .trust span::before,
+    .pcard li::before {
+      content: "";
+      width: 15px;
+      height: 15px;
+      flex: none;
+      display: inline-block;
+      vertical-align: -2px;
+      background: currentColor;
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;
+    }
+
+    .trust span::before {
+      color: var(--yd);
+    }
+
+    .pcard li::before {
+      color: var(--y);
+      margin-top: 3px;
+    }
+
+    /* bonuses */
+    .bonuses {
+      background: var(--g);
+      color: #fff;
+      border-radius: 48px;
+      margin: 0 24px;
+    }
+
+    .bonuses .head h2 {
+      color: #fff;
+    }
+
+    .bonuses .head p {
+      color: #c9d6d0;
+    }
+
+    .bonuses .eyebrow {
+      color: var(--y);
+    }
+
+    .bns {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 18px;
+    }
+
+    .bn {
+      grid-column: span 2;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 22px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .bn:nth-child(4),
+    .bn:nth-child(5) {
+      grid-column: span 3;
+    }
+
+    .bn .bi {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      background: var(--y);
+      color: var(--g);
+      display: grid;
+      place-items: center;
+    }
+
+    .bn .bi .ico {
+      width: 24px;
+      height: 24px;
+    }
+
+    .bn .bt {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: var(--y);
+      margin-bottom: 8px;
+    }
+
+    .bn h3 {
+      font-size: 19px;
+      line-height: 1.3;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    .bn p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.55;
+      color: #c9d6d0;
+    }
+
+    .bn:hover {
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    /* countdown */
+    .cdown {
+      margin: 0 0 22px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 18px;
+      padding: 16px 16px 14px;
+      text-align: center;
+    }
+
+    .cdl {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--y);
+      margin-bottom: 10px;
+    }
+
+    .cdt {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .cdt div {
+      background: rgba(0, 0, 0, 0.18);
+      border-radius: 12px;
+      padding: 10px 4px 8px;
+    }
+
+    .cdt b {
+      display: block;
+      font-family: "Inter Display", "Inter Tight", Inter, sans-serif;
+      font-size: 30px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cdt b.tick {
+      animation: tick 0.45s ease;
+    }
+
+    .cdt span {
+      display: block;
+      font-size: 11px;
+      color: #c9d6d0;
+      margin-top: 5px;
+      letter-spacing: 0.04em;
+    }
+
+    @keyframes tick {
+      0% {
+        transform: translateY(-35%);
+        opacity: 0;
+      }
+
+      100% {
+        transform: none;
+        opacity: 1;
+      }
+    }
+
+    /* button shine + pulse */
+    .btn.shine {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .btn.shine::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -60%;
+      width: 40%;
+      height: 100%;
+      background: linear-gradient(100deg,
+          transparent,
+          rgba(255, 255, 255, 0.55),
+          transparent);
+      transform: skewX(-20deg);
+      animation: shine 3.6s ease-in-out infinite 1.2s;
+      z-index: -1;
+    }
+
+    @keyframes shine {
+
+      0%,
+      55% {
+        left: -60%;
+      }
+
+      80%,
+      100% {
+        left: 130%;
+      }
+    }
+
+    .btn .arr {
+      display: inline-block;
+      transition: transform 0.25s;
+    }
+
+    .btn:hover .arr {
+      transform: translateX(4px);
+    }
+
+    /* scroll reveal */
+    .js .rv {
+      opacity: 0;
+      transform: translateY(26px);
+      transition:
+        opacity 0.7s cubic-bezier(0.2, 0.8, 0.2, 1),
+        transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .js .rv.in {
+      opacity: 1;
+      transform: none;
+    }
+
+    .js .prob.rv.in:hover,
+    .js .sec.rv.in:hover,
+    .js .bn.rv.in:hover {
+      transform: translateY(-4px);
+    }
+
+    /* hero entrance */
+    .js .hero .wrap>div:first-child>* {
+      opacity: 0;
+      animation: up 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    }
+
+    .js .hero .wrap>div:first-child>*:nth-child(1) {
+      animation-delay: 0.05s;
+    }
+
+    .js .hero .wrap>div:first-child>*:nth-child(2) {
+      animation-delay: 0.15s;
+    }
+
+    .js .hero .wrap>div:first-child>*:nth-child(3) {
+      animation-delay: 0.28s;
+    }
+
+    .js .hero .wrap>div:first-child>*:nth-child(4) {
+      animation-delay: 0.38s;
+    }
+
+    .js .hero .wrap>div:first-child>*:nth-child(5) {
+      animation-delay: 0.48s;
+    }
+
+    .js .hero .wrap>div:first-child>*:nth-child(6) {
+      animation-delay: 0.58s;
+    }
+
+    .js .stage {
+      opacity: 0;
+      animation: up 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.35s forwards;
+    }
+
+    .hero h1 .hl {
+      background-size: 0% 100%;
+      background-repeat: no-repeat;
+      animation: hl 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.9s forwards;
+    }
+
+    @keyframes hl {
+      to {
+        background-size: 100% 100%;
+      }
+    }
+
+    @keyframes up {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* floating hero pieces (desktop) */
+    @media (min-width: 641px) {
+      .c1 {
+        animation: float 6s ease-in-out infinite;
+      }
+
+      .c2 {
+        animation: float 7s ease-in-out infinite 1s;
+      }
+
+      .s1 {
+        animation: floatr1 8s ease-in-out infinite;
+      }
+
+      .s2 {
+        animation: floatr2 9s ease-in-out infinite 0.5s;
+      }
+
+      .phone {
+        animation: float 8s ease-in-out infinite 0.3s;
+      }
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    @keyframes floatr1 {
+
+      0%,
+      100% {
+        transform: rotate(-8deg) translateY(0);
+      }
+
+      50% {
+        transform: rotate(-9deg) translateY(-8px);
+      }
+    }
+
+    @keyframes floatr2 {
+
+      0%,
+      100% {
+        transform: rotate(-3deg) translateY(0);
+      }
+
+      50% {
+        transform: rotate(-2deg) translateY(-6px);
+      }
+    }
+
+    .sec .L {
+      transition: transform 0.35s;
+    }
+
+    .sec:hover .L {
+      transform: rotate(-8deg) scale(1.06);
+    }
+
+    .st .c {
+      transition: transform 0.35s;
+    }
+
+    .st:hover .c {
+      transform: scale(1.08);
+    }
+
+    @media (max-width: 640px) {
+      .bonuses {
+        margin: 0 12px;
+        border-radius: 32px;
+      }
+
+      .bns {
+        grid-template-columns: 1fr;
+      }
+
+      .bn,
+      .bn:nth-child(4),
+      .bn:nth-child(5) {
+        grid-column: auto;
+        flex-direction: row;
+        align-items: flex-start;
+        padding: 22px;
+      }
+
+      .bn .bi {
+        flex: none;
+        width: 44px;
+        height: 44px;
+      }
+
+      .tags {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .tg {
+        font-size: 13.5px;
+        padding: 10px 12px;
+        gap: 8px;
+        border-radius: 14px;
+        line-height: 1.25;
+      }
+
+      .tg span {
+        width: 26px;
+        height: 26px;
+        flex: none;
+      }
+
+      .tg span .ico {
+        width: 15px;
+        height: 15px;
+      }
+
+      .tg.hl {
+        grid-column: 1/-1;
+        justify-content: center;
+      }
+
+      .cdt b {
+        font-size: 26px;
+      }
+
+      .phone {
+        animation: float 7s ease-in-out infinite 1.4s;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .js .rv,
+      .js .hero .wrap>div:first-child>*,
+      .js .stage {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      .hero h1 .hl {
+        background-size: 100% 100%;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .price {
+        align-items: center;
+      }
+
+      .price .l {
+        white-space: nowrap;
+        line-height: 1.1;
+      }
+
+      .price .l small {
+        display: block;
+        font-size: 13px;
+        margin-top: 2px;
+      }
+    }
+
+    .leaksec {
+      background: #fff;
+    }
+
+    .lks {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 14px;
+      position: relative;
+    }
+
+    .lk {
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px 16px;
+      position: relative;
+    }
+
+    .lk .lkn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #a23b3b;
+      color: #fff;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .lk b {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+
+    .lk p {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.45;
+      color: var(--ink2);
+    }
+
+    .lkfoot {
+      margin-top: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      background: #fbf0ee;
+      border-radius: 22px;
+      padding: 24px 28px;
+    }
+
+    .lkfoot p {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--ink2);
+      max-width: 640px;
+    }
+
+    .lkfoot b {
+      color: #8e2f2f;
+    }
+
+    .sec.feat-i {
+      grid-column: 1/-1;
+      background: #fbf0ee;
+      border-color: #f0d6d2;
+    }
+
+    .sec.feat-i .L {
+      background: #a23b3b;
+      color: #fff;
+    }
+
+    .sec.feat-i h3 {
+      font-size: 24px;
+    }
+
+    .sec.feat-i p {
+      font-size: 16.5px;
+      max-width: 760px;
+    }
+
+    .newtag {
+      background: #a23b3b;
+      color: #fff;
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      margin-right: 6px;
+    }
+
+    @media (max-width: 980px) {
+      .lks {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .lks {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .lk {
+        padding: 16px 14px;
+      }
+
+      .lk b {
+        font-size: 16px;
+      }
+
+      .lk p {
+        font-size: 13.5px;
+      }
+
+      .lkfoot {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        padding: 20px;
+      }
+
+      .lkfoot .btn {
+        justify-content: center;
+      }
+
+      .sec.feat-i h3 {
+        font-size: 20px;
+      }
+    }
+
+    .attn {
+      border-left: 4px solid var(--y);
+      background: rgba(227, 169, 59, 0.1);
+      border-radius: 4px 14px 14px 4px;
+      padding: 14px 18px;
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--ink2);
+      margin: 0 0 22px;
+      max-width: 560px;
+      text-align: left;
+    }
+
+    .attn b {
+      color: #b9862a;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+    }
+
+    @media (max-width: 640px) {
+      .attn {
+        font-size: 14.5px;
+        padding: 12px 14px;
+        margin: 0 auto 18px;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+      }
+    }
+
+    /* ===== THEME: dark plum + orange/pink ===== */
+    :root {
+      --ink: #f6eef9;
+      --ink2: #d3c3dd;
+      --muted: #a894b6;
+      --y: #ff6b35;
+      --yd: #c9431a;
+      --cream: #1a0b26;
+      --sy: rgba(255, 107, 53, 0.14);
+      --line: rgba(255, 255, 255, 0.1);
+      --char: #12071b;
+      --g: #12071b;
+      --card: #24112f;
+      --card2: #2c1639;
+      --grad: linear-gradient(95deg, #ff6b35 0%, #f0508f 55%, #d94bd8 100%);
+    }
+
+    body {
+      background: #1a0b26 !important;
+      color: var(--ink);
+    }
+
+    nav {
+      background: rgba(26, 11, 38, 0.92) !important;
+      border-color: rgba(255, 255, 255, 0.08) !important;
+    }
+
+    .links a {
+      color: var(--ink2) !important;
+    }
+
+    .btn {
+      background: var(--grad) !important;
+      color: #fff !important;
+      box-shadow: 0 10px 30px rgba(240, 80, 143, 0.35) !important;
+    }
+
+    .btn.dark {
+      background: #12071b !important;
+    }
+
+    .eyebrow {
+      color: #ff8a5b !important;
+    }
+
+    .hero h1 .hl,
+    .gt {
+      background: var(--grad) !important;
+      -webkit-background-clip: text !important;
+      background-clip: text !important;
+      color: transparent !important;
+      animation: none !important;
+      background-size: 100% 100% !important;
+    }
+
+    .pill,
+    .works span.t,
+    .prob,
+    .sec,
+    .chk,
+    .tg,
+    .fq,
+    .price,
+    .mbar,
+    .testi,
+    .lk,
+    .ext,
+    .tc {
+      background: var(--card) !important;
+      border-color: rgba(255, 255, 255, 0.09) !important;
+      color: var(--ink);
+    }
+
+    .prob .ic,
+    .sec .cnt,
+    .tg span,
+    .prob.wide {
+      background: rgba(255, 107, 53, 0.16) !important;
+      color: #ff8a5b !important;
+    }
+
+    .prob.wide {
+      background: linear-gradient(135deg,
+          rgba(255, 107, 53, 0.18),
+          rgba(217, 75, 216, 0.16)) !important;
+    }
+
+    .leaksec,
+    .out,
+    .pricing,
+    .final {
+      background: transparent !important;
+    }
+
+    .sol,
+    .bonuses,
+    .strip {
+      background: #12071b !important;
+    }
+
+    .bonuses {
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .lkfoot,
+    .sec.feat-i {
+      background: linear-gradient(135deg,
+          rgba(255, 107, 53, 0.16),
+          rgba(217, 75, 216, 0.14)) !important;
+      border-color: rgba(255, 138, 91, 0.3) !important;
+    }
+
+    .lkfoot p,
+    .sec.feat-i p {
+      color: var(--ink2) !important;
+    }
+
+    .lkfoot b {
+      color: #ff8a5b !important;
+    }
+
+    .lk .lkn,
+    .sec.feat-i .L,
+    .lk .lkn {
+      background: var(--grad) !important;
+    }
+
+    .tg.hl {
+      background: var(--grad) !important;
+      border-color: transparent !important;
+    }
+
+    .pcard {
+      background: linear-gradient(160deg, #2c1639, #1a0b26) !important;
+      border: 1px solid rgba(255, 138, 91, 0.3) !important;
+    }
+
+    .st .c {
+      background: var(--grad) !important;
+      color: #fff !important;
+    }
+
+    .blob {
+      background: radial-gradient(closest-side,
+          rgba(240, 80, 143, 0.35),
+          rgba(240, 80, 143, 0)) !important;
+    }
+
+    .sheet,
+    .chat,
+    .c2,
+    .phone {
+      color: #1c1c1c;
+    }
+
+    .sheet .nm,
+    .sheet .big {
+      color: #1c1c1c !important;
+    }
+
+    .chat .q,
+    .c1 .q {
+      color: #1c1c1c;
+    }
+
+    .phone::after {
+      background: linear-gradient(rgba(26, 11, 38, 0), #1a0b26) !important;
+    }
+
+    .attn {
+      background: rgba(255, 107, 53, 0.1) !important;
+      border-left-color: #ff6b35 !important;
+      color: var(--ink2) !important;
+    }
+
+    .attn b {
+      color: #ff8a5b !important;
+    }
+
+    .price .r,
+    .price small {
+      color: var(--muted) !important;
+    }
+
+    .trust span::before {
+      color: #ff8a5b !important;
+    }
+
+    footer {
+      background: #12071b !important;
+      color: var(--muted);
+    }
+
+    .chk i {
+      background: var(--grad) !important;
+      color: #fff !important;
+    }
+
+    .fq summary h3,
+    .fq h3 {
+      color: var(--ink) !important;
+    }
+
+    .fq p {
+      color: var(--ink2) !important;
+    }
+
+    .prob h3,
+    .sec h3,
+    .chk,
+    .tg,
+    .lk b {
+      color: var(--ink) !important;
+    }
+
+    .prob p,
+    .sec p,
+    .lk p {
+      color: var(--ink2) !important;
+    }
+
+    .mbar {
+      border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .topbar {
+      background: linear-gradient(95deg, #ff6b35, #f0508f);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 9px 16px;
+      font-size: 14.5px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .topbar s {
+      opacity: 0.75;
+      font-weight: 500;
+    }
+
+    .topbar a {
+      color: #fff;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      font-weight: 800;
+    }
+
+    .tbcd b {
+      background: rgba(0, 0, 0, 0.18);
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tagpill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid rgba(255, 138, 91, 0.45);
+      background: rgba(255, 107, 53, 0.08);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #ff9c6e;
+      margin-bottom: 18px;
+    }
+
+    .tagpill i {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #ff6b35;
+      box-shadow: 0 0 10px #ff6b35;
+    }
+
+    .hero p.lead b {
+      color: var(--ink);
+    }
+
+    @media (max-width: 640px) {
+      .tagpill {
+        font-size: 10.5px;
+        letter-spacing: 0.08em;
+        padding: 7px 12px;
+      }
+
+      .topbar {
+        font-size: 13px;
+        gap: 10px;
+      }
+    }
+
+    .attn2 {
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-left: 4px solid #ff8a1f;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 2px 10px 10px 2px;
+      padding: 14px 18px;
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--ink2);
+      margin: 0 0 24px;
+      max-width: 560px;
+      text-align: left;
+    }
+
+    .attn2 b {
+      color: #ffa53a;
+    }
+
+    @media (max-width: 640px) {
+      .attn2 {
+        font-size: 14.5px;
+        padding: 12px 14px;
+        margin: 0 0 20px;
+      }
+    }
+
+    .attn2 {
+      font-size: 14px !important;
+      padding: 9px 14px !important;
+      margin: 0 0 18px !important;
+      line-height: 1.45 !important;
+    }
+
+    @media (max-width: 640px) {
+      .attn2 {
+        font-size: 12.5px !important;
+        padding: 8px 12px !important;
+        margin: 0 0 14px !important;
+      }
+
+      .secs {
+        gap: 10px !important;
+      }
+
+      .sec {
+        padding: 14px 16px !important;
+        border-radius: 14px !important;
+      }
+
+      .sec .top {
+        margin-bottom: 8px !important;
+      }
+
+      .sec .L {
+        width: 32px !important;
+        height: 32px !important;
+        font-size: 16px !important;
+        border-radius: 9px !important;
+      }
+
+      .sec .cnt {
+        font-size: 11px !important;
+        padding: 3px 9px !important;
+      }
+
+      .sec h3 {
+        font-size: 16px !important;
+        margin-bottom: 4px !important;
+      }
+
+      .sec p {
+        font-size: 13px !important;
+        line-height: 1.45 !important;
+      }
+
+      .sec.feat-i h3 {
+        font-size: 18px !important;
+      }
+
+      .sec.feat-i p {
+        font-size: 13.5px !important;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .sec {
+        display: grid !important;
+        grid-template-columns: 32px 1fr;
+        column-gap: 12px;
+        align-items: start;
+        padding: 12px 14px !important;
+      }
+
+      .sec .top {
+        display: contents !important;
+      }
+
+      .sec .L {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+      }
+
+      .sec h3 {
+        grid-column: 2;
+        grid-row: 1;
+        margin: 4px 0 2px !important;
+        font-size: 15.5px !important;
+      }
+
+      .sec p {
+        grid-column: 2;
+        grid-row: 2;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        font-size: 12.5px !important;
+      }
+
+      .sec .cnt {
+        display: none !important;
+      }
+
+      .secs {
+        gap: 8px !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar" id="topbar">
+    <span id="tbtext">Launch price <b>₦5,000</b> <s>₦10,000</s></span><span class="tbcd" id="tbcd" hidden><b
+        data-t="d">00</b>d <b data-t="h">00</b>h <b data-t="m">00</b>m
+      <b data-t="s">00</b>s</span><a href="#s-price" data-checkout>Get Instant Access →</a>
   </div>
-  <div class="trust"><span>For new and existing businesses</span><span>Use it on your phone</span><span>Instant access</span></div>
- </div>
- <div class="stage">
-  <div class="blob"></div>
-  <div class="sheet s1"><div class="tag">SECTION G</div><div class="big">G</div><div class="nm">Turn Enquiries into Sales</div><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln" style="width:60%"></div></div>
-  <div class="sheet s2"><div class="tag">SECTION I</div><div class="big">I</div><div class="nm">Fix Your<br>Sales</div><div class="ln"></div><div class="ln" style="width:85%"></div><div class="ln" style="width:55%"></div></div>
-  <div class="phone"><div class="screen"><img class="appshot" src="assets/app-home.webp" width="390" height="844" alt="The AI Prompt Kit app home screen"></div></div>
-  <div class="chat c1"><div class="who">Customer</div><p><span class="q">How much? 👀</span></p></div>
-  <div class="chat c2"><div class="who">Your reply, written with prompt G1</div><p>Hi! 😊 This one is ₦18,000 for 30ml. Warm, sweet and a lovely gift. Is it for you or someone special?</p></div>
- </div>
-</div></header>
+  <nav>
+    <div class="wrap">
+      <div class="logo">
+        <span class="mk"><i></i></span>AI Prompt Kit
+      </div>
+      <div class="links">
+        <a href="#s-problem">The problem</a><a href="#s-inside">What's inside</a><a href="#s-bonus">Bonuses</a><a
+          href="#s-how">How it works</a><a href="#s-faq">FAQ</a>
+      </div>
+      <a class="btn navcta" href="#s-price" data-checkout>Get instant access</a>
+    </div>
+  </nav>
 
-<div class="strip"><div class="wrap">
- <div><div class="n" data-count="39">39</div><div class="d">ready-to-use AI prompts</div></div>
- <div><div class="n" data-count="9">9</div><div class="d">sections, including how to fix your sales</div></div>
- <div><div class="n" data-count="12">12</div><div class="d">quick Fix Commands for weak answers</div></div>
- <div><div class="n">+1</div><div class="d">bonus WhatsApp Automation guide</div></div>
-</div></div>
+  <header class="hero" id="s-hero">
+    <div class="wrap">
+      <div>
+        <div class="attn2">
+          <b>Attention Business Owners:</b> If your sales go up and down, this
+          was built for you.
+        </div>
+        <h1>
+          Why are your sales
+          <span class="hl">up one week and gone the next?</span>
+        </h1>
+        <p class="lead">
+          Every day your sales are slow, someone who wanted what you sell is
+          <b>paying another business instead.</b> It’s rarely your product.
+          It’s how you’re <b>communicating your value</b>. Fix that, and you
+          move from <b>random sales to steady orders.</b>
+        </p>
+        <div class="works">
+          Works with <span class="t">ChatGPT</span><span class="t">Claude</span><span class="t">Gemini</span>
+        </div>
+        <div class="buyrow">
+          <a class="btn shine" href="#s-price" data-checkout>FIX MY SALES NOW <span class="arr">→</span></a>
+          <div class="price">
+            <div class="r">Regular price: <s>₦10,000</s></div>
+            <div class="l">₦5,000 <small>launch price</small></div>
+          </div>
+        </div>
+        <div class="trust">
+          <span>For new and existing businesses</span><span>Use it on your phone</span><span>Instant access</span>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="blob"></div>
+        <div class="sheet s1">
+          <div class="tag">SECTION G</div>
+          <div class="big">G</div>
+          <div class="nm">Turn Enquiries into Sales</div>
+          <div class="ln"></div>
+          <div class="ln" style="width: 80%"></div>
+          <div class="ln" style="width: 60%"></div>
+        </div>
+        <div class="sheet s2">
+          <div class="tag">SECTION I</div>
+          <div class="big">I</div>
+          <div class="nm">Fix Your<br />Sales</div>
+          <div class="ln"></div>
+          <div class="ln" style="width: 85%"></div>
+          <div class="ln" style="width: 55%"></div>
+        </div>
+        <div class="phone">
+          <div class="screen">
+            <img class="appshot" src="assets/app-home.webp" width="390" height="844"
+              alt="The AI Prompt Kit app home screen" />
+          </div>
+        </div>
+        <div class="chat c1">
+          <div class="who">Customer</div>
+          <p><span class="q">How much? 👀</span></p>
+        </div>
+        <div class="chat c2">
+          <div class="who">Your reply, written with prompt G1</div>
+          <p>
+            Hi! 😊 This one is ₦18,000 for 30ml. Warm, sweet and a lovely
+            gift. Is it for you or someone special?
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
 
-<section id="s-problem"><div class="wrap">
- <div class="head rv"><div class="eyebrow">Sound familiar?</div><h2>You're good at what you sell. It's everything around it that wears you out.</h2><p>Most business owners don't struggle with their product. They struggle with all the talking, posting and following up that selling needs.</p></div>
- <div class="probs">
-  <div class="prob rv"><div class="ic"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="6" y="2" width="12" height="20" rx="2" ry="2" /> <path d="M12 18h.01" /> </svg></div><h3>You open your phone to post… and nothing comes</h3><p>You know you should post every day, but you're out of ideas by Wednesday.</p></div>
-  <div class="prob rv"><div class="ic"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" /> <rect x="2" y="6" width="14" height="12" rx="2" /> </svg></div><h3>Videos feel hard</h3><p>You don't know what to film, what to say, or how to make people stop scrolling.</p></div>
-  <div class="prob rv"><div class="ic"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /> </svg></div><h3>Not enough of the right people see you</h3><p>You're posting, but the customers you want aren't finding you.</p></div>
-  <div class="prob rv"><div class="ic"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> <path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" /> </svg></div><h3>"How much?"… then silence</h3><p>People ask for the price and disappear, and you're not sure what to say next.</p></div>
-  <div class="prob rv"><div class="ic"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m11 17 2 2a1 1 0 1 0 3-3" /> <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" /> <path d="m21 3 1 11h-2" /> <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" /> <path d="M3 4h8" /> </svg></div><h3>Following up feels awkward</h3><p>You don't want to sound desperate, so many interested people never hear from you again.</p></div>
-  <div class="prob rv"><div class="ic"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m17 2 4 4-4 4" /> <path d="M3 11v-1a4 4 0 0 1 4-4h14" /> <path d="m7 22-4-4 4-4" /> <path d="M21 13v1a4 4 0 0 1-4 4H3" /> </svg></div><h3>Customers buy once and go quiet</h3><p>Getting them to come back, and bring their friends, never seems to happen on its own.</p></div>
-  <div class="prob rv wide"><h3>Replying to enquiries takes up your whole day.</h3><p>Typing the same answers again and again, while trying to sound professional every time, is exhausting.</p></div>
- </div>
-</div></section>
+  <div class="strip">
+    <div class="wrap">
+      <div>
+        <div class="n" data-count="39">39</div>
+        <div class="d">ready-to-use AI prompts</div>
+      </div>
+      <div>
+        <div class="n" data-count="9">9</div>
+        <div class="d">sections, including how to fix your sales</div>
+      </div>
+      <div>
+        <div class="n" data-count="12">12</div>
+        <div class="d">quick Fix Commands for weak answers</div>
+      </div>
+      <div>
+        <div class="n">+1</div>
+        <div class="d">bonus WhatsApp Automation guide</div>
+      </div>
+    </div>
+  </div>
 
-<section class="leaksec" id="s-fix"><div class="wrap">
- <div class="head rv"><div class="eyebrow">The Sales Leak Map</div><h2>Fix the exact step where you're losing sales</h2><p>Every sale passes through 6 steps. Most businesses lose customers at only one or two of them, so posting more doesn't help. The kit shows you which step is broken and gives you the prompts to fix it.</p></div>
- <div class="lks"><div class="lk rv"><span class="lkn">1</span><b>Seen</b><p>Few views, only friends buy</p></div><div class="lk rv"><span class="lkn">2</span><b>Interested</b><p>Views and likes, but nobody messages</p></div><div class="lk rv"><span class="lkn">3</span><b>Trust</b><p>“Is this legit?” “Is it original?”</p></div><div class="lk rv"><span class="lkn">4</span><b>Ask</b><p>“How much?”, then silence</p></div><div class="lk rv"><span class="lkn">5</span><b>Buy</b><p>“I want it”, but they never pay</p></div><div class="lk rv"><span class="lkn">6</span><b>Return</b><p>They buy once and disappear</p></div></div>
- <div class="lkfoot rv"><p><b>Then fix it:</b> make ordering and paying easy, build trust fast, rescue a slow week with a 7-day plan, and check every week what's bringing your sales.</p><a class="btn shine" href="#s-price" data-checkout>GET INSTANT ACCESS <span class="arr">→</span></a></div>
-</div></section>
-<section class="sol" id="s-sol"><div class="wrap">
- <div>
-  <div class="eyebrow" style="color:var(--y)">Introducing</div>
-  <h2>The <em>AI Prompt Kit</em> for Business Owners</h2>
-  <p>A collection of 39 ready-made AI prompts that do the heavy thinking for you. Copy a prompt, paste it into ChatGPT, Claude or Gemini, answer a few simple questions about your business, and get something you can actually use: a post, a video script, a reply to a customer, a plan.</p>
-  <a class="btn" href="#s-price" data-checkout>GET INSTANT ACCESS <span class="arr">→</span></a>
- </div>
- <div class="feats">
-  <div class="feat rv"><div class="num">1</div><div><h3>No AI experience needed</h3><p>If you can copy and paste, you can use this kit. Every prompt is written in simple, everyday English.</p></div></div>
-  <div class="feat rv"><div class="num">2</div><div><h3>Made for YOUR business</h3><p>You describe your business once, and every answer is about your products, your customers and your location.</p></div></div>
-  <div class="feat rv"><div class="num">3</div><div><h3>Real results, not just ideas</h3><p>Get ready-to-post content, ready-to-send messages and clear steps, not vague advice.</p></div></div>
- </div>
-</div></section>
+  <section id="s-problem">
+    <div class="wrap">
+      <div class="head rv">
+        <div class="eyebrow">Sound familiar?</div>
+        <h2>
+          You're good at what you sell. It's everything around it that wears
+          you out.
+        </h2>
+        <p>
+          Most business owners don't struggle with their product. They
+          struggle with all the talking, posting and following up that selling
+          needs.
+        </p>
+      </div>
+      <div class="probs">
+        <div class="prob rv">
+          <div class="ic">
+            <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="6" y="2" width="12" height="20" rx="2" ry="2" />
+              <path d="M12 18h.01" />
+            </svg>
+          </div>
+          <h3>You open your phone to post… and nothing comes</h3>
+          <p>
+            You know you should post every day, but you're out of ideas by
+            Wednesday.
+          </p>
+        </div>
+        <div class="prob rv">
+          <div class="ic">
+            <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" />
+              <rect x="2" y="6" width="14" height="12" rx="2" />
+            </svg>
+          </div>
+          <h3>Videos feel hard</h3>
+          <p>
+            You don't know what to film, what to say, or how to make people
+            stop scrolling.
+          </p>
+        </div>
+        <div class="prob rv">
+          <div class="ic">
+            <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m21 21-4.34-4.34" />
+              <circle cx="11" cy="11" r="8" />
+            </svg>
+          </div>
+          <h3>Not enough of the right people see you</h3>
+          <p>
+            You're posting, but the customers you want aren't finding you.
+          </p>
+        </div>
+        <div class="prob rv">
+          <div class="ic">
+            <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+              <path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" />
+              <path d="M12 17h.01" />
+            </svg>
+          </div>
+          <h3>"How much?"… then silence</h3>
+          <p>
+            People ask for the price and disappear, and you're not sure what
+            to say next.
+          </p>
+        </div>
+        <div class="prob rv">
+          <div class="ic">
+            <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+              <path
+                d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+              <path d="m21 3 1 11h-2" />
+              <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+              <path d="M3 4h8" />
+            </svg>
+          </div>
+          <h3>Following up feels awkward</h3>
+          <p>
+            You don't want to sound desperate, so many interested people never
+            hear from you again.
+          </p>
+        </div>
+        <div class="prob rv">
+          <div class="ic">
+            <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m17 2 4 4-4 4" />
+              <path d="M3 11v-1a4 4 0 0 1 4-4h14" />
+              <path d="m7 22-4-4 4-4" />
+              <path d="M21 13v1a4 4 0 0 1-4 4H3" />
+            </svg>
+          </div>
+          <h3>Customers buy once and go quiet</h3>
+          <p>
+            Getting them to come back, and bring their friends, never seems to
+            happen on its own.
+          </p>
+        </div>
+        <div class="prob rv wide">
+          <h3>Replying to enquiries takes up your whole day.</h3>
+          <p>
+            Typing the same answers again and again, while trying to sound
+            professional every time, is exhausting.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section id="s-inside"><div class="wrap">
- <div class="head rv"><div class="eyebrow">What's inside the kit</div><h2>9 sections. Every part of your business covered.</h2><p>Open the section for the problem you have today. Each one has ready-to-use prompts for that job.</p></div>
- <div class="secs">
-  <div class="sec feat-i rv"><div class="top"><span class="L">I</span><span class="cnt">5 prompts + Sales Leak Map</span></div><h3>Fix Why You're Not Making Sales</h3><p>Fix the exact step where you're losing customers. Make ordering and paying easy, build trust, rescue a slow week with a 7-day plan, and check what's bringing sales every week.</p></div>
-  <div class="sec rv"><div class="top"><span class="L">A</span><span class="cnt">5 prompts</span></div><h3>Understanding Your Business</h3><p>Help AI understand your business, find your best customers and see what to improve.</p></div>
-  <div class="sec rv"><div class="top"><span class="L">B</span><span class="cnt">7 prompts</span></div><h3>Branding and Business Identity</h3><p>Look and sound professional, with a name, story, voice, tagline and clear business policies.</p></div>
-  <div class="sec rv"><div class="top"><span class="L">C</span><span class="cnt">3 prompts</span></div><h3>Website and Online Presence</h3><p>Find out if you need a website, what it should have, and get the words written.</p></div>
-  <div class="sec rv"><div class="top"><span class="L">D</span><span class="cnt">4 prompts</span></div><h3>Know What to Post</h3><p>Post ideas for this week, a 30-day plan, and posts for festive seasons.</p></div>
-  <div class="sec rv"><div class="top"><span class="L">E</span><span class="cnt">5 prompts</span></div><h3>Create Your Posts and Videos</h3><p>Write-ups, video scripts with scene-by-scene filming steps, and product descriptions.</p></div>
-  <div class="sec rv"><div class="top"><span class="L">F</span><span class="cnt">3 prompts</span></div><h3>Get Seen Online</h3><p>Fix your social media profiles, use WhatsApp Business properly and plan campaigns.</p></div>
-  <div class="sec rv"><div class="top"><span class="L">G</span><span class="cnt">4 prompts</span></div><h3>Turn Enquiries into Sales</h3><p>Reply to "How much?", handle "e too cost", follow up and create offers.</p></div>
-  <div class="sec rv"><div class="top"><span class="L">H</span><span class="cnt">3 prompts</span></div><h3>Keep Customers Coming Back</h3><p>Handle complaints calmly, send after-sale messages and get referrals.</p></div>
- </div>
-</div></section>
+  <section class="leaksec" id="s-fix">
+    <div class="wrap">
+      <div class="head rv">
+        <div class="eyebrow">The Sales Leak Map</div>
+        <h2>Fix the exact step where you're losing sales</h2>
+        <p>
+          Every sale passes through 6 steps. Most businesses lose customers at
+          only one or two of them, so posting more doesn't help. The kit shows
+          you which step is broken and gives you the prompts to fix it.
+        </p>
+      </div>
+      <div class="lks">
+        <div class="lk rv">
+          <span class="lkn">1</span><b>Seen</b>
+          <p>Few views, only friends buy</p>
+        </div>
+        <div class="lk rv">
+          <span class="lkn">2</span><b>Interested</b>
+          <p>Views and likes, but nobody messages</p>
+        </div>
+        <div class="lk rv">
+          <span class="lkn">3</span><b>Trust</b>
+          <p>“Is this legit?” “Is it original?”</p>
+        </div>
+        <div class="lk rv">
+          <span class="lkn">4</span><b>Ask</b>
+          <p>“How much?”, then silence</p>
+        </div>
+        <div class="lk rv">
+          <span class="lkn">5</span><b>Buy</b>
+          <p>“I want it”, but they never pay</p>
+        </div>
+        <div class="lk rv">
+          <span class="lkn">6</span><b>Return</b>
+          <p>They buy once and disappear</p>
+        </div>
+      </div>
+      <div class="lkfoot rv">
+        <p>
+          <b>Then fix it:</b> make ordering and paying easy, build trust fast,
+          rescue a slow week with a 7-day plan, and check every week what's
+          bringing your sales.
+        </p>
+        <a class="btn shine" href="#s-price" data-checkout>GET INSTANT ACCESS <span class="arr">→</span></a>
+      </div>
+    </div>
+  </section>
+  <section class="sol" id="s-sol">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow" style="color: var(--y)">Introducing</div>
+        <h2>The <em>AI Prompt Kit</em> for Business Owners</h2>
+        <p>
+          A collection of 39 ready-made AI prompts that do the heavy thinking
+          for you. Copy a prompt, paste it into ChatGPT, Claude or Gemini,
+          answer a few simple questions about your business, and get something
+          you can actually use: a post, a video script, a reply to a customer,
+          a plan.
+        </p>
+        <a class="btn" href="#s-price" data-checkout>GET INSTANT ACCESS <span class="arr">→</span></a>
+      </div>
+      <div class="feats">
+        <div class="feat rv">
+          <div class="num">1</div>
+          <div>
+            <h3>No AI experience needed</h3>
+            <p>
+              If you can copy and paste, you can use this kit. Every prompt is
+              written in simple, everyday English.
+            </p>
+          </div>
+        </div>
+        <div class="feat rv">
+          <div class="num">2</div>
+          <div>
+            <h3>Made for YOUR business</h3>
+            <p>
+              You describe your business once, and every answer is about your
+              products, your customers and your location.
+            </p>
+          </div>
+        </div>
+        <div class="feat rv">
+          <div class="num">3</div>
+          <div>
+            <h3>Real results, not just ideas</h3>
+            <p>
+              Get ready-to-post content, ready-to-send messages and clear
+              steps, not vague advice.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="bonuses" id="s-bonus"><div class="wrap">
- <div class="head rv"><div class="eyebrow">Also included</div><h2>Bonuses that come with your kit</h2><p>Everything you need to start using the prompts with confidence, included in the same one-time payment.</p></div>
- <div class="bns"><div class="bn rv"><div class="bi"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M12 5v16" /> <path d="M16 13h2" /> <path d="M16 9h2" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /> <path d="M6 13h2" /> <path d="M6 9h2" /> </svg></div><div><span class="bt">BONUS 1</span><h3>Start Here guide and Setup Prompt</h3><p>A short guide that shows you exactly how to use the kit, plus one prompt that sets AI up for your business.</p></div></div><div class="bn rv"><div class="bi"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="12" cy="12" r="10" /> <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /> </svg></div><div><span class="bt">BONUS 2</span><h3>“What do you need help with?” finder</h3><p>Pick your problem from a simple list and go straight to the right prompt. No searching.</p></div></div><div class="bn rv"><div class="bi"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /> </svg></div><div><span class="bt">BONUS 3</span><h3>12 Fix Commands</h3><p>One-line fixes to paste when an AI answer is too long, too general or not quite right.</p></div></div><div class="bn rv"><div class="bi"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></div><div><span class="bt">BONUS 4</span><h3>WhatsApp Automation Quick-Start Guide</h3><p>What free WhatsApp Business can already do for you, and when paid automation is worth it.</p></div></div><div class="bn rv"><div class="bi"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></div><div><span class="bt">BONUS 5</span><h3>Words explained</h3><p>Hook, write-up, bio, call to action… every term in the kit, explained in plain English.</p></div></div></div>
-</div></section>
+  <section id="s-inside">
+    <div class="wrap">
+      <div class="head rv">
+        <div class="eyebrow">What's inside the kit</div>
+        <h2>9 sections. Every part of your business covered.</h2>
+        <p>
+          Open the section for the problem you have today. Each one has
+          ready-to-use prompts for that job.
+        </p>
+      </div>
+      <div class="secs">
+        <div class="sec feat-i rv">
+          <div class="top">
+            <span class="L">I</span><span class="cnt">5 prompts + Sales Leak Map</span>
+          </div>
+          <h3>Fix Why You're Not Making Sales</h3>
+          <p>
+            Fix the exact step where you're losing customers. Make ordering
+            and paying easy, build trust, rescue a slow week with a 7-day
+            plan, and check what's bringing sales every week.
+          </p>
+        </div>
+        <div class="sec rv">
+          <div class="top">
+            <span class="L">A</span><span class="cnt">5 prompts</span>
+          </div>
+          <h3>Understanding Your Business</h3>
+          <p>
+            Help AI understand your business, find your best customers and see
+            what to improve.
+          </p>
+        </div>
+        <div class="sec rv">
+          <div class="top">
+            <span class="L">B</span><span class="cnt">7 prompts</span>
+          </div>
+          <h3>Branding and Business Identity</h3>
+          <p>
+            Look and sound professional, with a name, story, voice, tagline
+            and clear business policies.
+          </p>
+        </div>
+        <div class="sec rv">
+          <div class="top">
+            <span class="L">C</span><span class="cnt">3 prompts</span>
+          </div>
+          <h3>Website and Online Presence</h3>
+          <p>
+            Find out if you need a website, what it should have, and get the
+            words written.
+          </p>
+        </div>
+        <div class="sec rv">
+          <div class="top">
+            <span class="L">D</span><span class="cnt">4 prompts</span>
+          </div>
+          <h3>Know What to Post</h3>
+          <p>
+            Post ideas for this week, a 30-day plan, and posts for festive
+            seasons.
+          </p>
+        </div>
+        <div class="sec rv">
+          <div class="top">
+            <span class="L">E</span><span class="cnt">5 prompts</span>
+          </div>
+          <h3>Create Your Posts and Videos</h3>
+          <p>
+            Write-ups, video scripts with scene-by-scene filming steps, and
+            product descriptions.
+          </p>
+        </div>
+        <div class="sec rv">
+          <div class="top">
+            <span class="L">F</span><span class="cnt">3 prompts</span>
+          </div>
+          <h3>Get Seen Online</h3>
+          <p>
+            Fix your social media profiles, use WhatsApp Business properly and
+            plan campaigns.
+          </p>
+        </div>
+        <div class="sec rv">
+          <div class="top">
+            <span class="L">G</span><span class="cnt">4 prompts</span>
+          </div>
+          <h3>Turn Enquiries into Sales</h3>
+          <p>
+            Reply to "How much?", handle "e too cost", follow up and create
+            offers.
+          </p>
+        </div>
+        <div class="sec rv">
+          <div class="top">
+            <span class="L">H</span><span class="cnt">3 prompts</span>
+          </div>
+          <h3>Keep Customers Coming Back</h3>
+          <p>
+            Handle complaints calmly, send after-sale messages and get
+            referrals.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="out" id="s-out"><div class="wrap">
- <div class="intro rv"><div class="eyebrow">What you can do with it</div><h2>Stop guessing. Start getting things done.</h2><p>Every day spent stuck on what to post or what to reply is a day a customer scrolls past. With the kit, help is ready whenever you need it.</p><a class="btn dark" href="#s-price" data-checkout>GET INSTANT ACCESS <span class="arr">→</span></a></div>
- <div class="checks">
-  <div class="chk rv"><i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20 6 9 17l-5-5" /> </svg></i>Create a 30-day content calendar</div>
-  <div class="chk rv"><i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20 6 9 17l-5-5" /> </svg></i>Get video ideas and full scripts</div>
-  <div class="chk rv"><i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20 6 9 17l-5-5" /> </svg></i>Write post write-ups and product descriptions</div>
-  <div class="chk rv"><i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20 6 9 17l-5-5" /> </svg></i>Improve your business branding</div>
-  <div class="chk rv"><i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20 6 9 17l-5-5" /> </svg></i>Plan marketing campaigns</div>
-  <div class="chk rv"><i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20 6 9 17l-5-5" /> </svg></i>Improve your social media profiles</div>
-  <div class="chk rv"><i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20 6 9 17l-5-5" /> </svg></i>Reply professionally to enquiries</div>
-  <div class="chk rv"><i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20 6 9 17l-5-5" /> </svg></i>Handle price objections calmly</div>
-  <div class="chk rv"><i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20 6 9 17l-5-5" /> </svg></i>Follow up with interested customers</div>
-  <div class="chk rv"><i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20 6 9 17l-5-5" /> </svg></i>Get customers to buy again</div>
- </div>
-</div></section>
+  <section class="bonuses" id="s-bonus">
+    <div class="wrap">
+      <div class="head rv">
+        <div class="eyebrow">Also included</div>
+        <h2>Bonuses that come with your kit</h2>
+        <p>
+          Everything you need to start using the prompts with confidence,
+          included in the same one-time payment.
+        </p>
+      </div>
+      <div class="bns">
+        <div class="bn rv">
+          <div class="bi">
+            <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v16" />
+              <path d="M16 13h2" />
+              <path d="M16 9h2" />
+              <path
+                d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+              <path d="M6 13h2" />
+              <path d="M6 9h2" />
+            </svg>
+          </div>
+          <div>
+            <span class="bt">BONUS 1</span>
+            <h3>Start Here guide and Setup Prompt</h3>
+            <p>
+              A short guide that shows you exactly how to use the kit, plus
+              one prompt that sets AI up for your business.
+            </p>
+          </div>
+        </div>
+        <div class="bn rv">
+          <div class="bi">
+            <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" />
+            </svg>
+          </div>
+          <div>
+            <span class="bt">BONUS 2</span>
+            <h3>“What do you need help with?” finder</h3>
+            <p>
+              Pick your problem from a simple list and go straight to the
+              right prompt. No searching.
+            </p>
+          </div>
+        </div>
+        <div class="bn rv">
+          <div class="bi">
+            <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" />
+            </svg>
+          </div>
+          <div>
+            <span class="bt">BONUS 3</span>
+            <h3>12 Fix Commands</h3>
+            <p>
+              One-line fixes to paste when an AI answer is too long, too
+              general or not quite right.
+            </p>
+          </div>
+        </div>
+        <div class="bn rv">
+          <div class="bi">
+            <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+            </svg>
+          </div>
+          <div>
+            <span class="bt">BONUS 4</span>
+            <h3>WhatsApp Automation Quick-Start Guide</h3>
+            <p>
+              What free WhatsApp Business can already do for you, and when
+              paid automation is worth it.
+            </p>
+          </div>
+        </div>
+        <div class="bn rv">
+          <div class="bi">
+            <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+              <path d="M20 2v4" />
+              <path d="M22 4h-4" />
+              <circle cx="4" cy="20" r="2" />
+            </svg>
+          </div>
+          <div>
+            <span class="bt">BONUS 5</span>
+            <h3>Words explained</h3>
+            <p>
+              Hook, write-up, bio, call to action… every term in the kit,
+              explained in plain English.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section id="s-who"><div class="wrap">
- <div class="head rv"><div class="eyebrow">Who it's for</div><h2>Made for everyday business owners</h2><p>Whatever you sell, online or in a shop, the prompts adapt to your business.</p></div>
- <div class="tags">
-  <span class="tg rv"><span><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" /> <path d="M7 2v20" /> <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" /> </svg></span>Food vendors</span><span class="tg rv"><span><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23" /> </svg></span>Fashion businesses</span><span class="tg rv"><span><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1" /> <circle cx="12" cy="8" r="2" /> <path d="M12 10v12" /> <path d="M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5" /> <path d="M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5" /> </svg></span>Perfume sellers</span><span class="tg rv"><span><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05" /> <path d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" /> </svg></span>Skincare businesses</span><span class="tg rv"><span><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="6" cy="6" r="3" /> <path d="M8.12 8.12 12 12" /> <path d="M20 4 8.12 15.88" /> <circle cx="6" cy="18" r="3" /> <path d="M14.8 14.8 20 20" /> </svg></span>Wig vendors</span><span class="tg rv"><span><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M10.5 3 8 9l4 13 4-13-2.5-6" /> <path d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z" /> <path d="M2 9h20" /> </svg></span>Jewellery sellers</span><span class="tg rv"><span><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /> </svg></span>Service providers</span><span class="tg rv"><span><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" /> <path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" /> <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" /> </svg></span>Other business owners</span><span class="tg rv hl"><span><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /> <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /> <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /> <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /> </svg></span>People about to start a business</span>
- </div>
- <p class="whonote">Already running a business? The prompts look at what you're doing now first, then help you improve it.</p>
-</div></section>
+  <section class="out" id="s-out">
+    <div class="wrap">
+      <div class="intro rv">
+        <div class="eyebrow">What you can do with it</div>
+        <h2>Stop guessing. Start getting things done.</h2>
+        <p>
+          Every day spent stuck on what to post or what to reply is a day a
+          customer scrolls past. With the kit, help is ready whenever you need
+          it.
+        </p>
+        <a class="btn dark" href="#s-price" data-checkout>GET INSTANT ACCESS <span class="arr">→</span></a>
+      </div>
+      <div class="checks">
+        <div class="chk rv">
+          <i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg></i>Create a 30-day content calendar
+        </div>
+        <div class="chk rv">
+          <i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg></i>Get video ideas and full scripts
+        </div>
+        <div class="chk rv">
+          <i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg></i>Write post write-ups and product descriptions
+        </div>
+        <div class="chk rv">
+          <i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg></i>Improve your business branding
+        </div>
+        <div class="chk rv">
+          <i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg></i>Plan marketing campaigns
+        </div>
+        <div class="chk rv">
+          <i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg></i>Improve your social media profiles
+        </div>
+        <div class="chk rv">
+          <i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg></i>Reply professionally to enquiries
+        </div>
+        <div class="chk rv">
+          <i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg></i>Handle price objections calmly
+        </div>
+        <div class="chk rv">
+          <i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg></i>Follow up with interested customers
+        </div>
+        <div class="chk rv">
+          <i><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg></i>Get customers to buy again
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section style="padding-top:20px" id="s-how"><div class="wrap">
- <div class="head rv"><div class="eyebrow">How it works</div><h2>Five simple steps</h2></div>
- <div class="steps">
-  <div class="st rv"><div class="c">1</div><div><h3>Get the kit</h3><p>Purchase, then save the app to your phone or download the PDFs.</p></div></div>
-  <div class="st rv"><div class="c">2</div><div><h3>Open the prompt you need</h3><p>Find your problem and go straight to its prompt.</p></div></div>
-  <div class="st rv"><div class="c">3</div><div><h3>Copy and paste</h3><p>Paste it into ChatGPT, Claude or Gemini.</p></div></div>
-  <div class="st rv"><div class="c">4</div><div><h3>Tell it about your business</h3><p>Answer a few simple questions.</p></div></div>
-  <div class="st rv"><div class="c">5</div><div><h3>Use what you get</h3><p>Adapt the result and use it straight away.</p></div></div>
- </div>
-</div></section>
+  <section id="s-who">
+    <div class="wrap">
+      <div class="head rv">
+        <div class="eyebrow">Who it's for</div>
+        <h2>Made for everyday business owners</h2>
+        <p>
+          Whatever you sell, online or in a shop, the prompts adapt to your
+          business.
+        </p>
+      </div>
+      <div class="tags">
+        <span class="tg rv"><span><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
+              <path d="M7 2v20" />
+              <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" />
+            </svg></span>Food vendors</span><span class="tg rv"><span><svg class="ico"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23" />
+            </svg></span>Fashion businesses</span><span class="tg rv"><span><svg class="ico"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1" />
+              <circle cx="12" cy="8" r="2" />
+              <path d="M12 10v12" />
+              <path d="M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5" />
+              <path d="M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5" />
+            </svg></span>Perfume sellers</span><span class="tg rv"><span><svg class="ico"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05" />
+              <path d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" />
+            </svg></span>Skincare businesses</span><span class="tg rv"><span><svg class="ico"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="6" cy="6" r="3" />
+              <path d="M8.12 8.12 12 12" />
+              <path d="M20 4 8.12 15.88" />
+              <circle cx="6" cy="18" r="3" />
+              <path d="M14.8 14.8 20 20" />
+            </svg></span>Wig vendors</span><span class="tg rv"><span><svg class="ico" xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M10.5 3 8 9l4 13 4-13-2.5-6" />
+              <path
+                d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z" />
+              <path d="M2 9h20" />
+            </svg></span>Jewellery sellers</span><span class="tg rv"><span><svg class="ico"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+            </svg></span>Service providers</span><span class="tg rv"><span><svg class="ico"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
+              <path
+                d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" />
+              <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" />
+            </svg></span>Other business owners</span><span class="tg rv hl"><span><svg class="ico"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+              <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" />
+              <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" />
+              <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" />
+            </svg></span>People about to start a business</span>
+      </div>
+      <p class="whonote">
+        Already running a business? The prompts look at what you're doing now
+        first, then help you improve it.
+      </p>
+    </div>
+  </section>
 
-<section class="testi hidden" id="s-testi"><!-- Add your 2 real testimonials below, then remove the word "hidden" from this line --><div class="wrap">
- <div class="head rv"><div class="eyebrow">What business owners say</div><h2>From people using the kit</h2></div>
- <div class="tcards">
-  <div class="tc rv"><div class="q">“</div><div class="txt">[Testimonial 1: the customer's own words will go here]</div><div class="p"><div class="av">Photo</div><div><div class="nm">[Customer name]</div><div class="bz">[Business type, city]</div></div></div></div>
-  <div class="tc rv"><div class="q">“</div><div class="txt">[Testimonial 2: the customer's own words will go here]</div><div class="p"><div class="av">Photo</div><div><div class="nm">[Customer name]</div><div class="bz">[Business type, city]</div></div></div></div>
- </div>
-</div></section>
+  <section style="padding-top: 20px" id="s-how">
+    <div class="wrap">
+      <div class="head rv">
+        <div class="eyebrow">How it works</div>
+        <h2>Five simple steps</h2>
+      </div>
+      <div class="steps">
+        <div class="st rv">
+          <div class="c">1</div>
+          <div>
+            <h3>Get the kit</h3>
+            <p>
+              Purchase, then save the app to your phone or download the PDFs.
+            </p>
+          </div>
+        </div>
+        <div class="st rv">
+          <div class="c">2</div>
+          <div>
+            <h3>Open the prompt you need</h3>
+            <p>Find your problem and go straight to its prompt.</p>
+          </div>
+        </div>
+        <div class="st rv">
+          <div class="c">3</div>
+          <div>
+            <h3>Copy and paste</h3>
+            <p>Paste it into ChatGPT, Claude or Gemini.</p>
+          </div>
+        </div>
+        <div class="st rv">
+          <div class="c">4</div>
+          <div>
+            <h3>Tell it about your business</h3>
+            <p>Answer a few simple questions.</p>
+          </div>
+        </div>
+        <div class="st rv">
+          <div class="c">5</div>
+          <div>
+            <h3>Use what you get</h3>
+            <p>Adapt the result and use it straight away.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="pricing" id="s-price"><div class="wrap">
- <div class="copy rv"><div class="eyebrow">Get the kit</div><h2>Everything you need, in one kit</h2><p>One payment gives you all 39 prompts, the Fix Commands and the bonus WhatsApp guide, ready to use on your phone.</p><p>Use them as often as you like, whenever you need help with your business.</p></div>
- <div class="pcard rv"><span class="badge">LAUNCH OFFER</span>
-  <div style="font-family:'Inter Display';font-size:26px;font-weight:800">AI Prompt Kit</div><div class="nm">for Business Owners</div>
-  <div class="reg">Regular price: <s>₦10,000</s></div>
-  <div class="launch">₦5,000</div><div class="once">Launch price · one-time payment</div>
-  <ul><li>39 ready-to-use AI prompts in 9 sections</li><li>Sales Leak Map and 5 prompts to fix why you're not making sales</li><li>Use it as an app on your phone, with one-tap copy, or download it as PDF files</li><li>Start Here guide and Setup Prompt</li><li>“What do you need help with?” prompt finder</li><li>12 Fix Commands and Words explained</li><li>Bonus: WhatsApp Automation Quick-Start Guide</li><li>Works with ChatGPT, Claude and Gemini</li></ul>
-  <div class="cdown" id="cdown" hidden><div class="cdl">Launch price ends in</div><div class="cdt"><div><b data-u="d">00</b><span>days</span></div><div><b data-u="h">00</b><span>hours</span></div><div><b data-u="m">00</b><span>mins</span></div><div><b data-u="s">00</b><span>secs</span></div></div></div>
-  <a class="btn shine" href="#s-price" data-checkout>GET INSTANT ACCESS <span class="arr">→</span></a>
-  <div class="fine">Digital product · Phone app + PDF files</div>
- </div>
-</div></section>
+  <section class="testi hidden" id="s-testi">
+    <!-- Add your 2 real testimonials below, then remove the word "hidden" from this line -->
+    <div class="wrap">
+      <div class="head rv">
+        <div class="eyebrow">What business owners say</div>
+        <h2>From people using the kit</h2>
+      </div>
+      <div class="tcards">
+        <div class="tc rv">
+          <div class="q">“</div>
+          <div class="txt">
+            [Testimonial 1: the customer's own words will go here]
+          </div>
+          <div class="p">
+            <div class="av">Photo</div>
+            <div>
+              <div class="nm">[Customer name]</div>
+              <div class="bz">[Business type, city]</div>
+            </div>
+          </div>
+        </div>
+        <div class="tc rv">
+          <div class="q">“</div>
+          <div class="txt">
+            [Testimonial 2: the customer's own words will go here]
+          </div>
+          <div class="p">
+            <div class="av">Photo</div>
+            <div>
+              <div class="nm">[Customer name]</div>
+              <div class="bz">[Business type, city]</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section style="padding-top:20px" id="s-faq"><div class="wrap">
- <div class="head rv"><div class="eyebrow">Questions</div><h2>Frequently asked questions</h2></div>
- <div class="faqs">
-  <details class="fq rv" open><summary><h3>Do I need experience using AI?</h3></summary><p>No. You copy a prompt, paste it into an AI app and answer a few simple questions. The Start Here guide shows you exactly how.</p></details>
-  <details class="fq rv"><summary><h3>Can I use ChatGPT?</h3></summary><p>Yes. Every prompt works in ChatGPT.</p></details>
-  <details class="fq rv"><summary><h3>Can I use Claude or Gemini?</h3></summary><p>Yes. The prompts work in ChatGPT, Claude and Gemini.</p></details>
-  <details class="fq rv"><summary><h3>Is this suitable for a new business?</h3></summary><p>Yes. If you're just starting, the prompts guide you step by step through the key decisions.</p></details>
-  <details class="fq rv"><summary><h3>Is it suitable for an existing business?</h3></summary><p>Yes. The prompts first look at what you're already doing, then help you improve it.</p></details>
-  <details class="fq rv"><summary><h3>How will I receive the kit?</h3></summary><p>Right after payment, you download one folder. Inside it are the PDF files, to read or print, and a START HERE page with the link to your app. Open the link and save the app to your phone's home screen. It has one-tap copy buttons and works offline. Use whichever you prefer.</p></details> <details class="fq rv"><summary><h3>What if I need help?</h3></summary><p>Send a message on WhatsApp to <a href="https://wa.me/2349169828254" style="color:var(--g);font-weight:600">09169828254</a> or email <a href="mailto:rokeebatakinnawo@gmail.com" style="color:var(--g);font-weight:600">rokeebatakinnawo@gmail.com</a>.</p></details> <details class="fq rv"><summary><h3>Do I need to download anything from Play Store or App Store?</h3></summary><p>No. You open the app link in your browser and tap "Add to Home Screen" or "Install app". It then sits on your phone like any other app.</p></details>
-  <details class="fq rv"><summary><h3>Is this a physical product?</h3></summary><p>No. It's a digital product. Nothing will be shipped to you.</p></details>
-  <details class="fq rv"><summary><h3>Do I need to pay separately for AI tools?</h3></summary><p>No. The prompts work with the free versions of ChatGPT, Claude and Gemini. Paid AI plans are optional and not included in the price of the kit.</p></details>
- </div>
-</div></section>
+  <section class="pricing" id="s-price">
+    <div class="wrap">
+      <div class="copy rv">
+        <div class="eyebrow">Get the kit</div>
+        <h2>Everything you need, in one kit</h2>
+        <p>
+          One payment gives you all 39 prompts, the Fix Commands and the bonus
+          WhatsApp guide, ready to use on your phone.
+        </p>
+        <p>
+          Use them as often as you like, whenever you need help with your
+          business.
+        </p>
+      </div>
+      <div class="pcard rv">
+        <span class="badge">LAUNCH OFFER</span>
+        <div style="
+              font-family: &quot;Inter Display&quot;;
+              font-size: 26px;
+              font-weight: 800;
+            ">
+          AI Prompt Kit
+        </div>
+        <div class="nm">for Business Owners</div>
+        <div class="reg">Regular price: <s>₦10,000</s></div>
+        <div class="launch">₦5,000</div>
+        <div class="once">Launch price · one-time payment</div>
+        <ul>
+          <li>39 ready-to-use AI prompts in 9 sections</li>
+          <li>
+            Sales Leak Map and 5 prompts to fix why you're not making sales
+          </li>
+          <li>
+            Use it as an app on your phone, with one-tap copy, or download it
+            as PDF files
+          </li>
+          <li>Start Here guide and Setup Prompt</li>
+          <li>“What do you need help with?” prompt finder</li>
+          <li>12 Fix Commands and Words explained</li>
+          <li>Bonus: WhatsApp Automation Quick-Start Guide</li>
+          <li>Works with ChatGPT, Claude and Gemini</li>
+        </ul>
+        <div class="cdown" id="cdown" hidden>
+          <div class="cdl">Launch price ends in</div>
+          <div class="cdt">
+            <div><b data-u="d">00</b><span>days</span></div>
+            <div><b data-u="h">00</b><span>hours</span></div>
+            <div><b data-u="m">00</b><span>mins</span></div>
+            <div><b data-u="s">00</b><span>secs</span></div>
+          </div>
+        </div>
+        <a class="btn shine" href="#s-price" data-checkout>GET INSTANT ACCESS <span class="arr">→</span></a>
+        <div class="fine">Digital product · Phone app + PDF files</div>
+      </div>
+    </div>
+  </section>
 
-<div class="final" id="s-final"><div class="fbox rv">
- <h2>Stop figuring everything out from scratch.</h2>
- <p>Get practical AI prompts for your content, your customers and your sales, and start using them today.</p>
- <a class="btn dark" style="font-size:17px;padding:20px 36px" href="#s-price" data-checkout>GET INSTANT ACCESS <span class="arr">→</span></a>
- <div class="note">Launch price: ₦5,000 <s style="opacity:.6">₦10,000</s> · Works with ChatGPT, Claude and Gemini</div>
-</div></div>
+  <section style="padding-top: 20px" id="s-faq">
+    <div class="wrap">
+      <div class="head rv">
+        <div class="eyebrow">Questions</div>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faqs">
+        <details class="fq rv" open>
+          <summary>
+            <h3>Do I need experience using AI?</h3>
+          </summary>
+          <p>
+            No. You copy a prompt, paste it into an AI app and answer a few
+            simple questions. The Start Here guide shows you exactly how.
+          </p>
+        </details>
+        <details class="fq rv">
+          <summary>
+            <h3>Can I use ChatGPT?</h3>
+          </summary>
+          <p>Yes. Every prompt works in ChatGPT.</p>
+        </details>
+        <details class="fq rv">
+          <summary>
+            <h3>Can I use Claude or Gemini?</h3>
+          </summary>
+          <p>Yes. The prompts work in ChatGPT, Claude and Gemini.</p>
+        </details>
+        <details class="fq rv">
+          <summary>
+            <h3>Is this suitable for a new business?</h3>
+          </summary>
+          <p>
+            Yes. If you're just starting, the prompts guide you step by step
+            through the key decisions.
+          </p>
+        </details>
+        <details class="fq rv">
+          <summary>
+            <h3>Is it suitable for an existing business?</h3>
+          </summary>
+          <p>
+            Yes. The prompts first look at what you're already doing, then
+            help you improve it.
+          </p>
+        </details>
+        <details class="fq rv">
+          <summary>
+            <h3>How will I receive the kit?</h3>
+          </summary>
+          <p>
+            Right after payment, you download one folder. Inside it are the
+            PDF files, to read or print, and a START HERE page with the link
+            to your app. Open the link and save the app to your phone's home
+            screen. It has one-tap copy buttons and works offline. Use
+            whichever you prefer.
+          </p>
+        </details>
+        <details class="fq rv">
+          <summary>
+            <h3>What if I need help?</h3>
+          </summary>
+          <p>
+            Send a message on WhatsApp to
+            <a href="https://wa.me/2349169828254" style="color: var(--g); font-weight: 600">09169828254</a>
+            or email
+            <a href="mailto:rokeebatakinnawo@gmail.com"
+              style="color: var(--g); font-weight: 600">rokeebatakinnawo@gmail.com</a>.
+          </p>
+        </details>
+        <details class="fq rv">
+          <summary>
+            <h3>
+              Do I need to download anything from Play Store or App Store?
+            </h3>
+          </summary>
+          <p>
+            No. You open the app link in your browser and tap "Add to Home
+            Screen" or "Install app". It then sits on your phone like any
+            other app.
+          </p>
+        </details>
+        <details class="fq rv">
+          <summary>
+            <h3>Is this a physical product?</h3>
+          </summary>
+          <p>No. It's a digital product. Nothing will be shipped to you.</p>
+        </details>
+        <details class="fq rv">
+          <summary>
+            <h3>Do I need to pay separately for AI tools?</h3>
+          </summary>
+          <p>
+            No. The prompts work with the free versions of ChatGPT, Claude and
+            Gemini. Paid AI plans are optional and not included in the price
+            of the kit.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
 
-<footer id="s-foot"><div class="wrap">
- <div><div class="logo"><span class="mk"><i></i></span>AI Prompt Kit</div><p style="max-width:320px;font-size:14.5px;line-height:1.6;margin-top:16px">Ready-to-use AI prompts for business owners.</p></div>
- <div class="cols">
-  <div><b>Kit</b><span>What's inside</span><span>How it works</span><span>Pricing</span></div>
-  <div><b>Help</b><span>FAQ</span><span><a href="https://wa.me/2349169828254">WhatsApp: 09169828254</a></span><span><a href="mailto:rokeebatakinnawo@gmail.com">rokeebatakinnawo@gmail.com</a></span></div>
- </div>
-</div>
-<div class="wrap"><div class="bottom" style="width:100%"><span>© 2026 AI Prompt Kit for Business Owners</span><span>[Terms] · [Privacy]</span></div></div>
-</footer>
+  <div class="final" id="s-final">
+    <div class="fbox rv">
+      <h2>Stop figuring everything out from scratch.</h2>
+      <p>
+        Get practical AI prompts for your content, your customers and your
+        sales, and start using them today.
+      </p>
+      <a class="btn dark" style="font-size: 17px; padding: 20px 36px" href="#s-price" data-checkout>GET INSTANT ACCESS
+        <span class="arr">→</span></a>
+      <div class="note">
+        Launch price: ₦5,000 <s style="opacity: 0.6">₦10,000</s> · Works with
+        ChatGPT, Claude and Gemini
+      </div>
+    </div>
+  </div>
 
-<div class="mbar" id="mbar"><div class="p"><small id="mbarlbl">Launch price · <s>₦10,000</s></small><b>₦5,000</b></div><a class="btn" href="#s-price" data-checkout>Get instant access</a></div>
-<script>
-/* Paste your Selar checkout link between the quotes. While it's empty, buttons scroll to the price section. */
-var CHECKOUT_URL = "https://selar.com/89v98v9ht5";
-document.querySelectorAll('[data-checkout]').forEach(function(a){ if (CHECKOUT_URL) a.href = CHECKOUT_URL; });
-var bar=document.getElementById('mbar'), hero=document.getElementById('s-hero'), price=document.getElementById('s-price');
-function onScroll(){ var y=window.scrollY, h=hero.offsetTop+hero.offsetHeight-200, p=price.getBoundingClientRect(); var inPrice=p.top<window.innerHeight&&p.bottom>0; bar.classList.toggle('show', y>h && !inPrice); }
-window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  <footer id="s-foot">
+    <div class="wrap">
+      <div>
+        <div class="logo">
+          <span class="mk"><i></i></span>AI Prompt Kit
+        </div>
+        <p style="
+              max-width: 320px;
+              font-size: 14.5px;
+              line-height: 1.6;
+              margin-top: 16px;
+            ">
+          Ready-to-use AI prompts for business owners.
+        </p>
+      </div>
+      <div class="cols">
+        <div>
+          <b>Kit</b><span>What's inside</span><span>How it works</span><span>Pricing</span>
+        </div>
+        <div>
+          <b>Help</b><span>FAQ</span><span><a href="https://wa.me/2349169828254">WhatsApp:
+              09169828254</a></span><span><a
+              href="mailto:rokeebatakinnawo@gmail.com">rokeebatakinnawo@gmail.com</a></span>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="bottom" style="width: 100%">
+        <span>© 2026 AI Prompt Kit for Business Owners</span><span>[Terms] · [Privacy]</span>
+      </div>
+    </div>
+  </footer>
 
-/* ---- Launch countdown ----
-   Set the REAL date and time your launch price ends (Nigeria time), e.g. "2026-12-20T23:59:00+01:00".
-   Leave it empty to hide the countdown. It hides itself once the date has passed. */
-var OFFER_ENDS = "";
-(function(){
- var box=document.getElementById('cdown'), lbl=document.getElementById('mbarlbl');
- if(!OFFER_ENDS||!box) return;
- var end=new Date(OFFER_ENDS).getTime(); if(isNaN(end)) return;
- var els={}; box.querySelectorAll('b[data-u]').forEach(function(b){els[b.dataset.u]=b;});
- function pad(n){return (n<10?'0':'')+n;}
- function set(u,v){var e=els[u]; if(e.textContent!==v){e.textContent=v; e.classList.remove('tick'); void e.offsetWidth; e.classList.add('tick');}}
- function run(){
-  var t=Math.floor((end-Date.now())/1000);
-  if(t<=0){box.hidden=true;var tb2=document.getElementById('tbcd');if(tb2){tb2.hidden=true;} if(lbl) lbl.innerHTML='Launch price · <s>₦10,000</s>'; clearInterval(iv); return;}
-  box.hidden=false;
-  var d=Math.floor(t/86400),h=Math.floor(t%86400/3600),m=Math.floor(t%3600/60),s=t%60;
-  set('d',pad(d));set('h',pad(h));set('m',pad(m));set('s',pad(s));
-  var tb=document.getElementById('tbcd');if(tb){tb.hidden=false;tb.querySelector('[data-t=d]').textContent=pad(d);tb.querySelector('[data-t=h]').textContent=pad(h);tb.querySelector('[data-t=m]').textContent=pad(m);tb.querySelector('[data-t=s]').textContent=pad(s);document.getElementById('tbtext').innerHTML='Launch price ends in';}
-  if(lbl) lbl.textContent='Ends in '+(d>0?d+'d ':'')+pad(h)+':'+pad(m)+':'+pad(s);
- }
- var iv=setInterval(run,1000); run();
-})();
-/* ---- Animations ---- */
-(function(){
- var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
- var items=[].slice.call(document.querySelectorAll('.rv'));
- if(reduce||!('IntersectionObserver' in window)){items.forEach(function(e){e.classList.add('in');});return;}
- // stagger siblings
- items.forEach(function(e){var p=e.parentElement,sib=[].slice.call(p.children).filter(function(c){return c.classList.contains('rv');}); var i=sib.indexOf(e); if(sib.length>1) e.style.transitionDelay=Math.min(i,8)*70+'ms';});
- var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.08});
- items.forEach(function(e){io.observe(e);});
- // remove stagger delay after reveal so hover is snappy
- document.addEventListener('transitionend',function(ev){if(ev.target.classList&&ev.target.classList.contains('in'))ev.target.style.transitionDelay='';});
- // count-up numbers
- var nums=[].slice.call(document.querySelectorAll('[data-count]'));
- var io2=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return; var el=en.target,to=+el.dataset.count,t0=null; io2.unobserve(el);
-  function step(ts){if(!t0)t0=ts; var p=Math.min((ts-t0)/1100,1); el.textContent=Math.round(to*(1-Math.pow(1-p,3))); if(p<1)requestAnimationFrame(step);} el.textContent='0'; requestAnimationFrame(step);});},{threshold:.5});
- nums.forEach(function(n){io2.observe(n);});
-})();
-</script>
-</body></html>
+  <div class="mbar" id="mbar">
+    <div class="p">
+      <small id="mbarlbl">Launch price · <s>₦10,000</s></small><b>₦5,000</b>
+    </div>
+    <a class="btn" href="#s-price" data-checkout>Get instant access</a>
+  </div>
+  <script>
+    /* Paste your Selar checkout link between the quotes. While it's empty, buttons scroll to the price section. */
+    var CHECKOUT_URL = "https://selar.com/89v98v9ht5";
+    document.querySelectorAll("[data-checkout]").forEach(function (a) {
+      if (CHECKOUT_URL) a.href = CHECKOUT_URL;
+    });
+    var bar = document.getElementById("mbar"),
+      hero = document.getElementById("s-hero"),
+      price = document.getElementById("s-price");
+    function onScroll() {
+      var y = window.scrollY,
+        h = hero.offsetTop + hero.offsetHeight - 200,
+        p = price.getBoundingClientRect();
+      var inPrice = p.top < window.innerHeight && p.bottom > 0;
+      bar.classList.toggle("show", y > h && !inPrice);
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    /* ---- Launch countdown ----
+ Set the REAL date and time your launch price ends (Nigeria time), e.g. "2026-12-20T23:59:00+01:00".
+ Leave it empty to hide the countdown. It hides itself once the date has passed. */
+    var OFFER_ENDS = "";
+    (function () {
+      var box = document.getElementById("cdown"),
+        lbl = document.getElementById("mbarlbl");
+      if (!OFFER_ENDS || !box) return;
+      var end = new Date(OFFER_ENDS).getTime();
+      if (isNaN(end)) return;
+      var els = {};
+      box.querySelectorAll("b[data-u]").forEach(function (b) {
+        els[b.dataset.u] = b;
+      });
+      function pad(n) {
+        return (n < 10 ? "0" : "") + n;
+      }
+      function set(u, v) {
+        var e = els[u];
+        if (e.textContent !== v) {
+          e.textContent = v;
+          e.classList.remove("tick");
+          void e.offsetWidth;
+          e.classList.add("tick");
+        }
+      }
+      function run() {
+        var t = Math.floor((end - Date.now()) / 1000);
+        if (t <= 0) {
+          box.hidden = true;
+          var tb2 = document.getElementById("tbcd");
+          if (tb2) {
+            tb2.hidden = true;
+          }
+          if (lbl) lbl.innerHTML = "Launch price · <s>₦10,000</s>";
+          clearInterval(iv);
+          return;
+        }
+        box.hidden = false;
+        var d = Math.floor(t / 86400),
+          h = Math.floor((t % 86400) / 3600),
+          m = Math.floor((t % 3600) / 60),
+          s = t % 60;
+        set("d", pad(d));
+        set("h", pad(h));
+        set("m", pad(m));
+        set("s", pad(s));
+        var tb = document.getElementById("tbcd");
+        if (tb) {
+          tb.hidden = false;
+          tb.querySelector("[data-t=d]").textContent = pad(d);
+          tb.querySelector("[data-t=h]").textContent = pad(h);
+          tb.querySelector("[data-t=m]").textContent = pad(m);
+          tb.querySelector("[data-t=s]").textContent = pad(s);
+          document.getElementById("tbtext").innerHTML =
+            "Launch price ends in";
+        }
+        if (lbl)
+          lbl.textContent =
+            "Ends in " +
+            (d > 0 ? d + "d " : "") +
+            pad(h) +
+            ":" +
+            pad(m) +
+            ":" +
+            pad(s);
+      }
+      var iv = setInterval(run, 1000);
+      run();
+    })();
+    /* ---- Animations ---- */
+    (function () {
+      var reduce =
+        window.matchMedia &&
+        matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var items = [].slice.call(document.querySelectorAll(".rv"));
+      if (reduce || !("IntersectionObserver" in window)) {
+        items.forEach(function (e) {
+          e.classList.add("in");
+        });
+        return;
+      }
+      // stagger siblings
+      items.forEach(function (e) {
+        var p = e.parentElement,
+          sib = [].slice.call(p.children).filter(function (c) {
+            return c.classList.contains("rv");
+          });
+        var i = sib.indexOf(e);
+        if (sib.length > 1)
+          e.style.transitionDelay = Math.min(i, 8) * 70 + "ms";
+      });
+      var io = new IntersectionObserver(
+        function (es) {
+          es.forEach(function (en) {
+            if (en.isIntersecting) {
+              en.target.classList.add("in");
+              io.unobserve(en.target);
+            }
+          });
+        },
+        { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
+      );
+      items.forEach(function (e) {
+        io.observe(e);
+      });
+      // remove stagger delay after reveal so hover is snappy
+      document.addEventListener("transitionend", function (ev) {
+        if (ev.target.classList && ev.target.classList.contains("in"))
+          ev.target.style.transitionDelay = "";
+      });
+      // count-up numbers
+      var nums = [].slice.call(document.querySelectorAll("[data-count]"));
+      var io2 = new IntersectionObserver(
+        function (es) {
+          es.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            var el = en.target,
+              to = +el.dataset.count,
+              t0 = null;
+            io2.unobserve(el);
+            function step(ts) {
+              if (!t0) t0 = ts;
+              var p = Math.min((ts - t0) / 1100, 1);
+              el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3)));
+              if (p < 1) requestAnimationFrame(step);
+            }
+            el.textContent = "0";
+            requestAnimationFrame(step);
+          });
+        },
+        { threshold: 0.5 },
+      );
+      nums.forEach(function (n) {
+        io2.observe(n);
+      });
+    })();
+  </script>
+</body>
+
+</html>
