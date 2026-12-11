@@ -397,8 +397,80 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .newtag{background:#A23B3B;color:#fff;border-radius:999px;padding:2px 8px;font-size:11px;letter-spacing:.06em;margin-right:6px}
 @media (max-width:980px){.lks{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:640px){.lks{grid-template-columns:1fr 1fr;gap:10px}.lk{padding:16px 14px}.lk b{font-size:16px}.lk p{font-size:13.5px}.lkfoot{flex-direction:column;align-items:stretch;text-align:center;padding:20px}.lkfoot .btn{justify-content:center}.sec.feat-i h3{font-size:20px}}
+.attn{border-left:4px solid var(--y);background:rgba(227,169,59,.10);border-radius:4px 14px 14px 4px;padding:14px 18px;font-size:16px;line-height:1.5;color:var(--ink2);margin:0 0 22px;max-width:560px;text-align:left}
+.attn b{color:#B9862A}
+.hero h1{font-size:50px}
+@media (max-width:640px){.attn{font-size:14.5px;padding:12px 14px;margin:0 auto 18px}.hero h1{font-size:34px}}
+
+/* ===== THEME: dark plum + orange/pink ===== */
+:root{--ink:#F6EEF9;--ink2:#D3C3DD;--muted:#A894B6;--y:#FF6B35;--yd:#C9431A;--cream:#1A0B26;--sy:rgba(255,107,53,.14);--line:rgba(255,255,255,.10);--char:#12071B;--g:#12071B;--card:#24112F;--card2:#2C1639;--grad:linear-gradient(95deg,#FF6B35 0%,#F0508F 55%,#D94BD8 100%)}
+body{background:#1A0B26!important;color:var(--ink)}
+nav{background:rgba(26,11,38,.92)!important;border-color:rgba(255,255,255,.08)!important}
+.links a{color:var(--ink2)!important}
+.btn{background:var(--grad)!important;color:#fff!important;box-shadow:0 10px 30px rgba(240,80,143,.35)!important}
+.btn.dark{background:#12071B!important}
+.eyebrow{color:#FF8A5B!important}
+.hero h1 .hl,.gt{background:var(--grad)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;animation:none!important;background-size:100% 100%!important}
+.pill,.works span.t,.prob,.sec,.chk,.tg,.fq,.price,.mbar,.testi,.lk,.ext,.tc{background:var(--card)!important;border-color:rgba(255,255,255,.09)!important;color:var(--ink)}
+.prob .ic,.sec .cnt,.tg span,.prob.wide{background:rgba(255,107,53,.16)!important;color:#FF8A5B!important}
+.prob.wide{background:linear-gradient(135deg,rgba(255,107,53,.18),rgba(217,75,216,.16))!important}
+.leaksec,.out,.pricing,.final{background:transparent!important}
+.sol,.bonuses,.strip{background:#12071B!important}
+.bonuses{border:1px solid rgba(255,255,255,.06)}
+.lkfoot,.sec.feat-i{background:linear-gradient(135deg,rgba(255,107,53,.16),rgba(217,75,216,.14))!important;border-color:rgba(255,138,91,.3)!important}
+.lkfoot p,.sec.feat-i p{color:var(--ink2)!important}.lkfoot b{color:#FF8A5B!important}
+.lk .lkn,.sec.feat-i .L,.lk .lkn{background:var(--grad)!important}
+.tg.hl{background:var(--grad)!important;border-color:transparent!important}
+.pcard{background:linear-gradient(160deg,#2C1639,#1A0B26)!important;border:1px solid rgba(255,138,91,.3)!important}
+.st .c{background:var(--grad)!important;color:#fff!important}
+.blob{background:radial-gradient(closest-side,rgba(240,80,143,.35),rgba(240,80,143,0))!important}
+.sheet,.chat,.c2,.phone{color:#1C1C1C}
+.sheet .nm,.sheet .big{color:#1C1C1C!important}
+.chat .q,.c1 .q{color:#1C1C1C}
+.phone::after{background:linear-gradient(rgba(26,11,38,0),#1A0B26)!important}
+.attn{background:rgba(255,107,53,.10)!important;border-left-color:#FF6B35!important;color:var(--ink2)!important}.attn b{color:#FF8A5B!important}
+.price .r,.price small{color:var(--muted)!important}
+.trust span::before{color:#FF8A5B!important}
+footer{background:#12071B!important;color:var(--muted)}
+.chk i{background:var(--grad)!important;color:#fff!important}
+.fq summary h3,.fq h3{color:var(--ink)!important}.fq p{color:var(--ink2)!important}
+.prob h3,.sec h3,.chk,.tg,.lk b{color:var(--ink)!important}.prob p,.sec p,.lk p{color:var(--ink2)!important}
+.mbar{border-top:1px solid rgba(255,255,255,.1)!important}
+.topbar{background:linear-gradient(95deg,#FF6B35,#F0508F);color:#fff;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;padding:9px 16px;font-size:14.5px;font-weight:600;text-align:center}
+.topbar s{opacity:.75;font-weight:500}.topbar a{color:#fff;text-decoration:underline;text-underline-offset:3px;font-weight:800}
+.tbcd b{background:rgba(0,0,0,.18);border-radius:6px;padding:2px 6px;font-variant-numeric:tabular-nums}
+.tagpill{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,138,91,.45);background:rgba(255,107,53,.08);border-radius:999px;padding:8px 16px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#FF9C6E;margin-bottom:18px}
+.tagpill i{width:7px;height:7px;border-radius:50%;background:#FF6B35;box-shadow:0 0 10px #FF6B35}
+.hero p.lead b{color:var(--ink)}
+@media (max-width:640px){.tagpill{font-size:10.5px;letter-spacing:.08em;padding:7px 12px}.topbar{font-size:13px;gap:10px}}
+.attn2{border:1px solid rgba(255,255,255,.10);border-left:4px solid #FF8A1F;background:rgba(255,255,255,.04);border-radius:2px 10px 10px 2px;padding:14px 18px;font-size:16px;line-height:1.55;color:var(--ink2);margin:0 0 24px;max-width:560px;text-align:left}
+.attn2 b{color:#FFA53A}
+@media (max-width:640px){.attn2{font-size:14.5px;padding:12px 14px;margin:0 0 20px}}
+.attn2{font-size:14px!important;padding:9px 14px!important;margin:0 0 18px!important;line-height:1.45!important}
+@media (max-width:640px){
+ .attn2{font-size:12.5px!important;padding:8px 12px!important;margin:0 0 14px!important}
+ .secs{gap:10px!important}
+ .sec{padding:14px 16px!important;border-radius:14px!important}
+ .sec .top{margin-bottom:8px!important}
+ .sec .L{width:32px!important;height:32px!important;font-size:16px!important;border-radius:9px!important}
+ .sec .cnt{font-size:11px!important;padding:3px 9px!important}
+ .sec h3{font-size:16px!important;margin-bottom:4px!important}
+ .sec p{font-size:13px!important;line-height:1.45!important}
+ .sec.feat-i h3{font-size:18px!important}.sec.feat-i p{font-size:13.5px!important}
+}
+@media (max-width:640px){
+ .sec{display:grid!important;grid-template-columns:32px 1fr;column-gap:12px;align-items:start;padding:12px 14px!important}
+ .sec .top{display:contents!important}
+ .sec .L{grid-column:1;grid-row:1/span 2}
+ .sec h3{grid-column:2;grid-row:1;margin:4px 0 2px!important;font-size:15.5px!important}
+ .sec p{grid-column:2;grid-row:2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px!important}
+ .sec .cnt{display:none!important}
+ .secs{gap:8px!important}
+}
 </style></head><body>
 
+
+<div class="topbar" id="topbar"><span id="tbtext">Launch price <b>₦5,000</b> <s>₦10,000</s></span><span class="tbcd" id="tbcd" hidden><b data-t="d">00</b>d <b data-t="h">00</b>h <b data-t="m">00</b>m <b data-t="s">00</b>s</span><a href="#s-price" data-checkout>Get Instant Access →</a></div>
 <nav><div class="wrap">
  <div class="logo"><span class="mk"><i></i></span>AI Prompt Kit</div>
  <div class="links"><a href="#s-problem">The problem</a><a href="#s-inside">What's inside</a><a href="#s-bonus">Bonuses</a><a href="#s-how">How it works</a><a href="#s-faq">FAQ</a></div>
@@ -407,15 +479,15 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 
 <header class="hero" id="s-hero"><div class="wrap">
  <div>
-  <span class="pill"><b>39</b> AI prompts for business owners</span>
-  <h1>Fix why you're not <span class="hl">making sales.</span></h1>
-  <p class="lead">Go from <b>“How much?”</b> and silence to <b>“I’ve sent the money.”</b> 39 ready-to-use AI prompts that fix the step where you're losing customers, then help you post, reply, build trust and close the sale.</p>
+  <div class="attn2"><b>Attention Business Owners:</b> If your sales go up and down, this was built for you.</div>
+  <h1>Why are your sales <span class="hl">up one week and gone the next?</span></h1>
+  <p class="lead">Every day your sales are slow, someone who wanted what you sell is <b>paying another business instead.</b> It’s rarely your product. It’s how you’re <b>communicating your value</b>. Fix that, and you move from <b>random sales to steady orders.</b></p>
   <div class="works">Works with <span class="t">ChatGPT</span><span class="t">Claude</span><span class="t">Gemini</span></div>
   <div class="buyrow">
-   <a class="btn shine" href="#s-price" data-checkout>GET INSTANT ACCESS <span class="arr">→</span></a>
+   <a class="btn shine" href="#s-price" data-checkout>FIX MY SALES NOW <span class="arr">→</span></a>
    <div class="price"><div class="r">Regular price: <s>₦10,000</s></div><div class="l">₦5,000 <small>launch price</small></div></div>
   </div>
-  <div class="trust"><span>39 ready-to-use prompts</span><span>No AI experience needed</span><span>Opens on your phone</span></div>
+  <div class="trust"><span>For new and existing businesses</span><span>Use it on your phone</span><span>Instant access</span></div>
  </div>
  <div class="stage">
   <div class="blob"></div>
@@ -595,10 +667,11 @@ var OFFER_ENDS = "";
  function set(u,v){var e=els[u]; if(e.textContent!==v){e.textContent=v; e.classList.remove('tick'); void e.offsetWidth; e.classList.add('tick');}}
  function run(){
   var t=Math.floor((end-Date.now())/1000);
-  if(t<=0){box.hidden=true; if(lbl) lbl.innerHTML='Launch price · <s>₦10,000</s>'; clearInterval(iv); return;}
+  if(t<=0){box.hidden=true;var tb2=document.getElementById('tbcd');if(tb2){tb2.hidden=true;} if(lbl) lbl.innerHTML='Launch price · <s>₦10,000</s>'; clearInterval(iv); return;}
   box.hidden=false;
   var d=Math.floor(t/86400),h=Math.floor(t%86400/3600),m=Math.floor(t%3600/60),s=t%60;
   set('d',pad(d));set('h',pad(h));set('m',pad(m));set('s',pad(s));
+  var tb=document.getElementById('tbcd');if(tb){tb.hidden=false;tb.querySelector('[data-t=d]').textContent=pad(d);tb.querySelector('[data-t=h]').textContent=pad(h);tb.querySelector('[data-t=m]').textContent=pad(m);tb.querySelector('[data-t=s]').textContent=pad(s);document.getElementById('tbtext').innerHTML='Launch price ends in';}
   if(lbl) lbl.textContent='Ends in '+(d>0?d+'d ':'')+pad(h)+':'+pad(m)+':'+pad(s);
  }
  var iv=setInterval(run,1000); run();
